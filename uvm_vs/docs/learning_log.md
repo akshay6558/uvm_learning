@@ -230,3 +230,45 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: [Current Date]
+
+### Session 4: Starting Phase 3 - Analysis Components & TLM
+
+#### Phase 3 Overview:
+**Goal:** Implement Monitors, Scoreboards, and Coverage for the AXI Verification IP.
+
+**Topics:**
+1. Transaction Level Modeling (TLM) Communication
+2. UVM Monitors and Analysis Ports
+3. UVM Scoreboards and Predictors
+4. Functional Coverage (Covergroups, Coverpoints, Crosses)
+5. Environment Connections
+
+#### Files Created in Phase 3:
+- ✅ `README_PHASE3.md` - Phase 3 instructions and tasks
+- ✅ `axi_monitor.sv` - Monitor implementation
+- ✅ `axi_scoreboard.sv` - Scoreboard implementation
+- ✅ `axi_coverage.sv` - Functional Coverage implementation
+- ✅ `analysis_env.sv` - Environment connections
+- ✅ `solutions/` directory - Completed versions of the practice files
+
+#### Concepts to Master:
+- **TLM Analysis Ports:** Broadcasting transactions.
+- **TLM FIFOs:** Buffering transactions in the Scoreboard.
+- **Scoreboard Predictors:** Modeling expected behavior.
+- **Coverage:** Defining and sampling covergroups.
+
+#### Phase 3 Checkpoints Created:
+- ✅ `checkpoint_07.md` - TLM & Monitor Basics
+- ✅ `checkpoint_08.md` - Scoreboards & Predictors
+- ✅ `checkpoint_09.md` - Functional Coverage
+
+#### Next Steps:
+- [ ] Complete TODOs in `phase3_analysis/axi_monitor.sv`
+- [ ] Complete TODOs in `phase3_analysis/axi_scoreboard.sv`
+- [ ] Complete TODOs in `phase3_analysis/axi_coverage.sv`
+- [ ] Complete TODOs in `phase3_analysis/analysis_env.sv`
+- [ ] Answer Phase 3 Checkpoint questions
+
+---
