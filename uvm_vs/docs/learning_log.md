@@ -230,3 +230,35 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: [Current Date]
+
+### Session 4: Starting Phase 3 - Intermediate Components
+
+#### Phase 3 Overview:
+**Goal:** Master UVM monitors, scoreboards, and functional coverage.
+
+**Topics:**
+1. Monitor architecture and passive observation
+2. TLM analysis ports and broadcasting
+3. Scoreboard design with expected/actual FIFOs
+4. Functional coverage with covergroups and crosses
+
+#### Files Created in Phase 3:
+- ✅ `axi_monitor.sv` & `axi_monitor_SOLUTION.sv`
+- ✅ `axi_scoreboard.sv` & `axi_scoreboard_SOLUTION.sv`
+- ✅ `axi_coverage.sv` & `axi_coverage_SOLUTION.sv`
+- ✅ `docs/concepts/02_monitor_architecture.md`
+- ✅ `docs/concepts/03_scoreboard_design.md`
+- ✅ `docs/concepts/04_functional_coverage.md`
+- ✅ `docs/checkpoints/checkpoint_07.md` (Monitors)
+- ✅ `docs/checkpoints/checkpoint_08.md` (Scoreboards)
+- ✅ `docs/checkpoints/checkpoint_09.md` (Coverage)
+
+#### Next Steps:
+- [ ] Complete TODOs in `axi_monitor.sv`
+- [ ] Complete TODOs in `axi_scoreboard.sv`
+- [ ] Complete TODOs in `axi_coverage.sv`
+- [ ] Answer Checkpoints 7-9
+
+---
