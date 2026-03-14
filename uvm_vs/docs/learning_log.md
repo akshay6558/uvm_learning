@@ -230,3 +230,30 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: [Current Date]
+
+### Session 4: Starting Phase 3 - Scoreboards & Coverage
+
+#### Phase 3 Overview:
+**Goal:** Implement data checking and functional coverage collection to verify the correctness of the AXI protocol behavior across multiple agents.
+
+**Topics:**
+1. UVM Scoreboards and TLM Analysis Ports
+2. Functional Coverage in UVM
+
+#### Files Created in Phase 3:
+- ✅ docs/concepts/02_scoreboards.md - Concept explanation for scoreboards
+- ✅ docs/concepts/03_coverage.md - Concept explanation for coverage
+- ✅ docs/checkpoints/checkpoint_07.md - Scoreboarding quiz
+- ✅ docs/checkpoints/checkpoint_08.md - Coverage quiz
+- ✅ phase3_scoreboards_coverage/axi_scoreboard.sv - Hands-on practice file
+- ✅ phase3_scoreboards_coverage/axi_coverage.sv - Hands-on practice file
+- ✅ phase3_scoreboards_coverage/multi_agent_env_updated.sv - Integration
+
+#### Action Items:
+- [ ] Read concepts 02 and 03
+- [ ] Complete TODOs 1-3 in axi_scoreboard.sv
+- [ ] Complete TODOs 4-6 in axi_coverage.sv
+- [ ] Complete TODOs 7-10 in multi_agent_env_updated.sv
+- [ ] Answer checkpoints 07 and 08
