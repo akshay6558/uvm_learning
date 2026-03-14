@@ -26,7 +26,9 @@ uvm_vs/
 │       ├── checkpoint_03.md          # Phase 1: Response Handling
 │       ├── checkpoint_04.md          # Phase 2: Read & Mixed Sequences
 │       ├── checkpoint_05.md          # Phase 2: Slave Components
-│       └── checkpoint_06.md          # Phase 2: Virtual Sequences
+│       ├── checkpoint_06.md          # Phase 2: Virtual Sequences
+│       ├── checkpoint_07.md          # Phase 3: Scoreboarding
+│       └── checkpoint_08.md          # Phase 3: Coverage
 ├── phase1_foundation/
 │   ├── axi_seq_item.sv               # TODO 1-2
 │   ├── axi_write_seq.sv              # TODO 3-4
@@ -38,13 +40,27 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_scoreboards_coverage/       # Current Phase
+│   ├── axi_scoreboard.sv              # TODO 1-3
+│   ├── axi_coverage.sv                # TODO 4-6
+│   └── multi_agent_env_updated.sv     # TODO 7-8
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 3 - Scoreboards & Coverage
+
+**Goal:** Implement data checking and functional coverage collection
+
+**Tasks:**
+- [ ] Complete axi_scoreboard.sv (TODO 1-3)
+- [ ] Complete axi_coverage.sv (TODO 4-6)
+- [ ] Complete multi_agent_env_updated.sv (TODO 7-8)
+- [ ] Answer Checkpoint Questions (07 and 08)
+
+## 🎯 Previous Phase: Phase 1 - Foundation
 
 **Goal:** Generate and send single AXI Write transaction
 
