@@ -230,3 +230,22 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: February 02, 2026
+
+### Session 4: Starting Phase 3 - Scoreboards & Coverage
+
+#### Phase 3 Overview:
+**Goal:** Implement robust correctness checking and track verification progress
+
+**Topics:**
+1. Transaction-Level Modeling (TLM)
+2. UVM Scoreboards
+3. Functional Coverage (Covergroups and Coverpoints)
+4. AXI specific protocol checks
+
+#### Next Steps:
+- [ ] Implement `axi_scoreboard.sv`
+- [ ] Implement `axi_coverage.sv`
+- [ ] Read concepts `05_scoreboards_and_tlm.md` and `06_functional_coverage.md`
+- [ ] Complete Checkpoints 07 and 08
