@@ -230,3 +230,32 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: March 16, 2026
+
+### Session 4: Starting Phase 3 - Scoreboarding & Coverage
+
+#### Phase 3 Overview:
+**Goal:** Verify correctness of transactions and measure functional coverage
+
+**Topics:**
+1. UVM Scoreboard role and architecture
+2. TLM Analysis Ports and Exports
+3. Storing and comparing expected vs actual data
+4. UVM Subscriber for coverage
+5. SystemVerilog Covergroups and Coverpoints
+
+#### Files Created in Phase 3:
+- ✅ axi_scoreboard.sv - Practice scoreboard
+- ✅ axi_scoreboard_solution.sv - Scoreboard solution
+- ✅ axi_coverage.sv - Practice coverage subscriber
+- ✅ axi_coverage_solution.sv - Coverage subscriber solution
+
+#### Phase 3 Checkpoints Created:
+- ✅ [checkpoint_07.md](../checkpoints/checkpoint_07.md) - Scoreboarding
+- ✅ [checkpoint_08.md](../checkpoints/checkpoint_08.md) - Coverage
+
+#### Next Steps:
+- [ ] Complete TODOs in axi_scoreboard.sv
+- [ ] Complete TODOs in axi_coverage.sv
+- [ ] Answer Checkpoint 07 & 08 questions
