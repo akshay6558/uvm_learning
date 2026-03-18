@@ -230,3 +230,32 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current
+
+### Session 4: Starting Phase 3 - Scoreboarding and Coverage
+
+#### Phase 3 Overview:
+**Goal:** Analyze DUT behavior using UVM Scoreboards and Functional Coverage
+
+**Topics:**
+1. Using `uvm_analysis_port` and `uvm_tlm_analysis_fifo` to broadcast and receive transactions.
+2. Building a Scoreboard (`uvm_scoreboard`) with a reference model to verify correctness.
+3. Implementing Functional Coverage (`uvm_subscriber`, `covergroup`, `coverpoint`, `cross`).
+
+#### Files Created in Phase 3:
+- ✅ `phase3_scoreboarding/README_PHASE3.md` - Phase structure and objectives
+- ✅ `docs/concepts/05_scoreboarding_basics.md` - Concept guide for scoreboarding
+- ✅ `docs/concepts/06_coverage_basics.md` - Concept guide for coverage
+- ✅ `docs/checkpoints/checkpoint_07.md` & `_SOLUTIONS.md` - Scoreboarding checkpoint
+- ✅ `docs/checkpoints/checkpoint_08.md` & `_SOLUTIONS.md` - Coverage checkpoint
+- ✅ `phase3_scoreboarding/axi_scoreboard.sv` - Practice file
+- ✅ `phase3_scoreboarding/axi_scoreboard_solution.sv` - Reference implementation
+- ✅ `phase3_scoreboarding/axi_coverage.sv` - Practice file
+- ✅ `phase3_scoreboarding/axi_coverage_solution.sv` - Reference implementation
+
+#### Next Steps:
+- [ ] Complete TODOs in `axi_scoreboard.sv` practice file
+- [ ] Complete TODOs in `axi_coverage.sv` practice file
+- [ ] Review Reference Solutions
+- [ ] Answer Checkpoint 07 & 08 Questions
