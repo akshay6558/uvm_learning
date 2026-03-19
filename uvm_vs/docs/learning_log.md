@@ -230,3 +230,31 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: January 19, 2026
+
+### Session 4: Starting Phase 3 - Scoreboard & Coverage
+
+#### Phase 3 Overview:
+**Goal:** Implement checking and coverage collection
+
+**Topics:**
+1. Scoreboard concepts and TLM FIFOs
+2. Comparing expected vs actual data
+3. Functional coverage concepts
+4. Covergroups, coverpoints, and cross coverage
+
+#### Files Created in Phase 3:
+- ✅ axi_scoreboard.sv - Hands-on scoreboard implementation
+- ✅ axi_scoreboard_solution.sv - Complete scoreboard solution
+- ✅ axi_coverage.sv - Hands-on coverage implementation
+- ✅ axi_coverage_solution.sv - Complete coverage solution
+
+#### Action Items:
+- [ ] Read concepts 02_scoreboard_basics.md and 03_coverage_concepts.md
+- [ ] Complete TODOs in axi_scoreboard.sv
+- [ ] Answer Checkpoint 7 questions
+- [ ] Complete TODOs in axi_coverage.sv
+- [ ] Answer Checkpoint 8 questions
+
+---
