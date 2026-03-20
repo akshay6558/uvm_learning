@@ -230,3 +230,32 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: March 20, 2026
+
+### Session 4: Starting Phase 3 - Monitors and Scoreboards
+
+#### Phase 3 Overview:
+**Goal:** Implement protocol monitors and verification scoreboards
+
+**Topics:**
+1. UVM Monitors and passive vs active agents
+2. Extracting transactions from signals
+3. UVM Scoreboards and TLM communication
+4. Analysis ports, exports, and FIFOs
+5. Functional verification checking logic
+
+#### Files Created in Phase 3:
+- ✅ axi_monitor.sv - Protocol Monitor with TODOs
+- ✅ axi_monitor_SOLUTIONS.sv - Solutions for Protocol Monitor
+- ✅ axi_scoreboard.sv - Verification Scoreboard with TODOs
+- ✅ axi_scoreboard_SOLUTIONS.sv - Solutions for Scoreboard
+- ✅ checkpoint_07.md - Checkpoint on UVM Monitors
+- ✅ checkpoint_08.md - Checkpoint on UVM Scoreboards
+
+#### Phase 3 Completion Status:
+- [ ] Complete TODO 1-4 in axi_monitor.sv
+- [ ] Complete TODO 5-8 in axi_scoreboard.sv
+- [ ] Answer checkpoint 07 and 08 questions
+
+---
