@@ -1,5 +1,31 @@
 # Learning Log
 
+## Date: Current
+
+### Session: Phase 0 - SystemVerilog Foundation
+
+#### What I Need to Learn:
+1. **Object-Oriented Programming:**
+   - How `new()` allocates memory.
+   - The difference between shallow copy, deep copy, and cloning.
+   - Inheritance and virtual functions (polymorphism).
+2. **Data Structures:**
+   - When to use queues vs. dynamic arrays.
+   - Associative arrays for memory maps.
+3. **Assertions and Coverage:**
+   - Immediate vs. Concurrent assertions.
+   - Setting up functional coverage with covergroups.
+
+#### Action Items:
+- [ ] Read concepts `02_sv_oops_basics.md` and `03_sv_data_structures.md`.
+- [ ] Practice writing OOPs and data structures code.
+- [ ] Complete Checkpoint 07.
+- [ ] Read concept `04_sv_assertions_coverage.md`.
+- [ ] Practice writing assertions and functional coverage.
+- [ ] Complete Checkpoint 08.
+
+---
+
 ## Date: January 15, 2026
 
 ### Session 1: Understanding Sequence-Sequencer-Driver Flow
