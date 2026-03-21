@@ -38,21 +38,25 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_scoreboards_and_bursts/
+│   ├── axi_burst_seq.sv
+│   ├── axi_scoreboard.sv
+│   └── README_PHASE3.md
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 3 - AXI Burst Transactions and Scoreboards
 
-**Goal:** Generate and send single AXI Write transaction
+**Goal:** Master AXI Burst types and implement a UVM Scoreboard to verify read/write operations.
 
 **Tasks:**
-- [ ] Complete axi_seq_item.sv (TODO 1-2)
-- [ ] Complete axi_write_seq.sv (TODO 3-4)
-- [ ] Complete axi_driver.sv (TODO 5-8)
-- [ ] Answer Checkpoint Questions
+- [ ] Complete Phase 3 reading material (Burst Transactions, Scoreboards)
+- [ ] Complete axi_burst_seq.sv (TODO 1)
+- [ ] Complete axi_scoreboard.sv (TODO 2)
+- [ ] Answer Checkpoint 7 and 8 Questions
 
 ## 📝 Learning Log
 

@@ -230,3 +230,23 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: [Current Date]
+
+### Session 4: Starting Phase 3 - AXI Burst Transactions and Scoreboards
+
+#### Phase 3 Overview:
+**Goal:** Master AXI burst types and learn how to implement scoreboards to verify transactions.
+
+**Topics:**
+1. AXI Burst Transactions (FIXED, INCR, WRAP)
+2. Implementing `axi_burst_seq.sv`
+3. Understanding UVM Scoreboards and Analysis Ports
+4. Implementing `axi_scoreboard.sv`
+
+#### Next Steps:
+- [ ] Read concepts 05 and 06
+- [ ] Complete TODOs in Phase 3 directory
+- [ ] Complete Checkpoints 07 and 08
+
+---
