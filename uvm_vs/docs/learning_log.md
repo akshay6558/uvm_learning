@@ -1,5 +1,33 @@
 # Learning Log
 
+## Date: Current
+
+### Session: Creating Phase 0 - SV & UVM Basics
+
+#### What I Created Today:
+1. **SystemVerilog Concepts:**
+   - OOP & Data Structures (`02_sv_oop_data_structures.md`)
+   - Deep Copy vs. Shallow Copy vs. Clone (`03_sv_copy_clone.md`)
+   - Assertions (SVA) & Functional Coverage (`04_sv_assertions_coverage.md`)
+2. **UVM Architecture Concepts:**
+   - The `uvm_config_db` mechanism (`05_uvm_config_db.md`)
+   - UVM Components: Monitors, Agents, Drivers, Sequencers (`06_uvm_components_architecture.md`)
+   - Advanced Sequencers: `m_sequencer`, `p_sequencer`, Virtual Sequences (`07_uvm_sequencer_advanced.md`)
+3. **Practice Materials:**
+   - Created `phase0_sv_basics/` directory with `README.md`
+   - Added `sv_oop_practice.sv`, `sv_copy_clone.sv`, `sv_assertions_coverage.sv`
+   - Paired all practice files with `_solution.sv` equivalents.
+4. **Assessment:**
+   - Added `checkpoint_07.md` and `checkpoint_07_SOLUTIONS.md` covering Phase 0.
+   - Integrated new structure into main `README.md`.
+
+#### Next Steps:
+- [ ] Review the new Phase 0 concepts.
+- [ ] Complete the hands-on practice files.
+- [ ] Answer Checkpoint 07 questions to ensure mastery before continuing with Phase 1.
+
+---
+
 ## Date: January 15, 2026
 
 ### Session 1: Understanding Sequence-Sequencer-Driver Flow
