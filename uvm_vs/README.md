@@ -19,14 +19,18 @@ uvm_vs/
 │   │   ├── 01_sequence_basics.md
 │   │   ├── 02_sequencer_architecture.md
 │   │   ├── 03_driver_implementation.md
-│   │   └── 04_response_handling.md
+│   │   ├── 04_response_handling.md
+│   │   ├── 05_monitor_implementation.md  # Phase 3: Monitor Theory
+│   │   └── 06_scoreboard_design.md       # Phase 3: Scoreboard Theory
 │   └── checkpoints/
 │       ├── checkpoint_01.md          # Phase 1: Sequence Flow
 │       ├── checkpoint_02.md          # Phase 1: Randomization
 │       ├── checkpoint_03.md          # Phase 1: Response Handling
 │       ├── checkpoint_04.md          # Phase 2: Read & Mixed Sequences
 │       ├── checkpoint_05.md          # Phase 2: Slave Components
-│       └── checkpoint_06.md          # Phase 2: Virtual Sequences
+│       ├── checkpoint_06.md          # Phase 2: Virtual Sequences
+│       ├── checkpoint_07.md          # Phase 3: AXI Monitor
+│       └── checkpoint_08.md          # Phase 3: UVM Scoreboard
 ├── phase1_foundation/
 │   ├── axi_seq_item.sv               # TODO 1-2
 │   ├── axi_write_seq.sv              # TODO 3-4
@@ -38,21 +42,26 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_verification/
+│   ├── axi_monitor.sv                # TODO 1-4
+│   ├── axi_monitor_solution.sv
+│   ├── axi_scoreboard.sv             # TODO 5-8
+│   └── axi_scoreboard_solution.sv
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 3 - Verification Components
 
-**Goal:** Generate and send single AXI Write transaction
+**Goal:** Understand passive vs active agents, build AXI monitor, and create UVM scoreboard
 
 **Tasks:**
-- [ ] Complete axi_seq_item.sv (TODO 1-2)
-- [ ] Complete axi_write_seq.sv (TODO 3-4)
-- [ ] Complete axi_driver.sv (TODO 5-8)
-- [ ] Answer Checkpoint Questions
+- [ ] Complete axi_monitor.sv (TODO 1-4)
+- [ ] Answer Checkpoint 7 Questions
+- [ ] Complete axi_scoreboard.sv (TODO 5-8)
+- [ ] Answer Checkpoint 8 Questions
 
 ## 📝 Learning Log
 
