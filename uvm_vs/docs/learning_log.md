@@ -230,3 +230,38 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: March 22, 2026
+
+### Session 4: Starting Phase 3 - Verification Components (Monitors & Scoreboards)
+
+#### Phase 3 Overview:
+**Goal:** Build observation and checking mechanisms for the testbench.
+
+**Topics:**
+1. Passive vs Active Agents
+2. AXI Monitor Implementation (observing handshakes)
+3. TLM Analysis Ports and Exports
+4. UVM Scoreboard Design
+5. Verification logic (comparing expected vs actual)
+
+#### Files Created in Phase 3:
+- ✅ `phase3_verification/README_PHASE3.md` - Phase overview
+- ✅ `docs/concepts/05_monitor_implementation.md` - Monitor theory
+- ✅ `docs/concepts/06_scoreboard_design.md` - Scoreboard theory
+- ✅ `phase3_verification/axi_monitor.sv` - Practice file
+- ✅ `phase3_verification/axi_monitor_solution.sv` - Solution
+- ✅ `phase3_verification/axi_scoreboard.sv` - Practice file
+- ✅ `phase3_verification/axi_scoreboard_solution.sv` - Solution
+
+#### Phase 3 Checkpoints Created:
+- ✅ `checkpoint_07.md` - AXI Monitor
+- ✅ `checkpoint_08.md` - UVM Scoreboard
+
+#### Action Items:
+- [ ] Read `05_monitor_implementation.md`
+- [ ] Complete TODO 1-4 in `axi_monitor.sv`
+- [ ] Complete Checkpoint 7
+- [ ] Read `06_scoreboard_design.md`
+- [ ] Complete TODO 5-8 in `axi_scoreboard.sv`
+- [ ] Complete Checkpoint 8
