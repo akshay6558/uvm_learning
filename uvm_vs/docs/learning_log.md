@@ -1,5 +1,35 @@
 # Learning Log
 
+## Date: January 20, 2026
+
+### Session 4: Starting Phase 0 - SystemVerilog Fundamentals
+
+#### Phase 0 Overview:
+**Goal:** Master the core constructs of SystemVerilog required before diving deep into UVM. This phase covers object-oriented programming (OOPs), data structures, memory object operations (copy/clone), and verification techniques like assertions and coverage.
+
+**Topics:**
+1. Object-Oriented Programming (Classes, inheritance, polymorphism)
+2. Data structures (Queues, dynamic arrays, associative arrays)
+3. Copy vs. Clone (Shallow and deep copy)
+4. SystemVerilog Assertions (SVA) and Functional Coverage
+
+#### Files Planned in Phase 0:
+- `uvm_vs/docs/concepts/00_sv_oops.md`
+- `uvm_vs/docs/concepts/00_sv_data_structures.md`
+- `uvm_vs/docs/concepts/00_sv_copy_clone.md`
+- `uvm_vs/docs/concepts/00_sv_assertions_coverage.md`
+- `uvm_vs/phase0_sv_fundamentals/oops_practice.sv`
+- `uvm_vs/phase0_sv_fundamentals/copy_clone_practice.sv`
+- `uvm_vs/docs/checkpoints/checkpoint_00_sv.md`
+
+#### Action Items:
+- [ ] Read new concept documentation on SV fundamentals.
+- [ ] Complete practice SV files.
+- [ ] Review Mermaid diagrams included in the documentation.
+- [ ] Understand the usage of uvm_config_db, Monitor, Driver, and Sequencer through updated diagram documentation.
+
+---
+
 ## Date: January 15, 2026
 
 ### Session 1: Understanding Sequence-Sequencer-Driver Flow
