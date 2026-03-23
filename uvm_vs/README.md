@@ -38,21 +38,27 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_registers_scoreboards/
+│   ├── axi_reg_block.sv              # TODO: Define registers
+│   ├── axi_reg_adapter.sv            # TODO: Implement adapter
+│   └── axi_scoreboard.sv             # TODO: Build scoreboard
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 3 - Registers & Scoreboards
 
-**Goal:** Generate and send single AXI Write transaction
+**Goal:** Master UVM Register Abstraction Layer and Scoreboard verification
 
 **Tasks:**
-- [ ] Complete axi_seq_item.sv (TODO 1-2)
-- [ ] Complete axi_write_seq.sv (TODO 3-4)
-- [ ] Complete axi_driver.sv (TODO 5-8)
-- [ ] Answer Checkpoint Questions
+- [ ] Read `docs/concepts/02_uvm_ral_basics.md`
+- [ ] Read `docs/concepts/03_scoreboard_design.md`
+- [ ] Complete `axi_reg_block.sv`
+- [ ] Complete `axi_reg_adapter.sv`
+- [ ] Complete `axi_scoreboard.sv`
+- [ ] Answer Checkpoints 07 & 08
 
 ## 📝 Learning Log
 
