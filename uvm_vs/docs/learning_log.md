@@ -230,3 +230,28 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current Day
+
+### Session 4: Starting Phase 3 - Registers & Scoreboards
+
+#### Phase 3 Overview:
+**Goal:** Master UVM Register Abstraction Layer and data checking via Scoreboards
+
+**Topics:**
+1. UVM RAL architecture (`uvm_reg`, `uvm_reg_block`, `uvm_reg_map`)
+2. RAL adapter integration (`uvm_reg_adapter`)
+3. Scoreboard design (Predictors and Comparators)
+
+#### Files Created in Phase 3:
+- `docs/concepts/02_uvm_ral_basics.md`
+- `docs/concepts/03_scoreboard_design.md`
+- `phase3_registers_scoreboards/axi_reg_block.sv`
+- `phase3_registers_scoreboards/axi_reg_adapter.sv`
+- `phase3_registers_scoreboards/axi_scoreboard.sv`
+
+#### Next Steps:
+- [ ] Complete TODOs in `axi_reg_block.sv`
+- [ ] Complete TODOs in `axi_reg_adapter.sv`
+- [ ] Complete TODOs in `axi_scoreboard.sv`
+- [ ] Answer Checkpoints 07 and 08
