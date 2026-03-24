@@ -90,6 +90,27 @@
 
 ---
 
+## Date: January 20, 2026
+
+### Session 4: Starting Phase 0 - SystemVerilog Foundation
+
+#### Phase 0 Overview:
+**Goal:** Build a solid foundation in SystemVerilog before diving deeper into UVM and Verification.
+
+**Topics:**
+1. Object-Oriented Programming (OOP) concepts (Classes, Inheritance, Polymorphism)
+2. Data Structures (Queues, Dynamic Arrays, Associative Arrays)
+3. Object Copying and Cloning (Shallow vs Deep)
+4. SystemVerilog Assertions (SVA)
+5. Functional Coverage (Covergroups, Coverpoints, Bins)
+
+#### Next Steps:
+- [ ] Create concept documentation files for Phase 0
+- [ ] Create practice and solution files for each topic
+- [ ] Answer Checkpoint 00 questions
+
+---
+
 ## Date: January 18, 2026
 
 ### Session 3: Starting Phase 2 - Multi-Agent Coordination
