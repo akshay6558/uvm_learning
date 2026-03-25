@@ -1,5 +1,32 @@
 # Learning Log
 
+## Date: Current
+
+### Session: Starting Phase 0 - SystemVerilog Fundamentals
+
+#### Phase 0 Overview:
+**Goal:** Master the foundational SystemVerilog concepts needed for advanced verification.
+
+**Topics:**
+1. Object-Oriented Programming (Classes, inheritance, polymorphism)
+2. Advanced Data Structures (Queues, dynamic arrays, associative arrays)
+3. Object Copying and Cloning strategies
+4. SystemVerilog Assertions (SVA) for temporal checking
+5. Functional Coverage
+
+#### Files Created in Phase 0:
+- ✅ sv_oop_practice.sv - OOP & data structures exercises
+- ✅ sv_oop_practice_solution.sv - Solutions for OOP exercises
+- ✅ sv_assertion_coverage.sv - Assertions & coverage exercises
+- ✅ sv_assertion_coverage_solution.sv - Solutions for SVA/Coverage exercises
+
+#### Key Concepts to Master:
+- The distinction between object handles and objects.
+- How shallow copy differs from deep copy.
+- The use of `virtual` methods for polymorphism.
+- Syntax and usage of concurrent assertions and properties.
+- Defining covergroups, coverpoints, and understanding bins.
+
 ## Date: January 15, 2026
 
 ### Session 1: Understanding Sequence-Sequencer-Driver Flow
