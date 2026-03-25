@@ -38,21 +38,25 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_analysis/
+│   ├── axi_monitor.sv                # TODO 1-4
+│   ├── axi_scoreboard.sv             # TODO 5-8
+│   └── axi_coverage.sv               # TODO 9-11
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 3 - Analysis Components
 
-**Goal:** Generate and send single AXI Write transaction
+**Goal:** Master observation, checking, and coverage collection in UVM
 
 **Tasks:**
-- [ ] Complete axi_seq_item.sv (TODO 1-2)
-- [ ] Complete axi_write_seq.sv (TODO 3-4)
-- [ ] Complete axi_driver.sv (TODO 5-8)
-- [ ] Answer Checkpoint Questions
+- [ ] Complete axi_monitor.sv (TODO 1-4)
+- [ ] Complete axi_scoreboard.sv (TODO 5-8)
+- [ ] Complete axi_coverage.sv (TODO 9-11)
+- [ ] Answer Checkpoint 07 Questions
 
 ## 📝 Learning Log
 

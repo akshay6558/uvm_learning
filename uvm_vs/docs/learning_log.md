@@ -230,3 +230,20 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current
+
+### Session 4: Starting Phase 3 - Analysis Components
+
+#### Phase 3 Overview:
+**Goal:** Master observation, checking, and coverage collection in UVM
+
+**Topics:**
+1. Monitors: Passive observation of the interface
+2. Scoreboards: Checking data integrity
+3. Coverage: Tracking verification progress
+4. TLM (Transaction Level Modeling) communication
+
+#### Action Items:
+- [ ] Complete Phase 3 analysis components practice files
+- [ ] Complete Checkpoint 07
