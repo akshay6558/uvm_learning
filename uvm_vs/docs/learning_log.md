@@ -230,3 +230,37 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: January 20, 2026
+
+### Session 4: Starting Phase 3 - Scoreboards and Checkers
+
+#### Phase 3 Overview:
+**Goal:** Master passive monitoring, TLM communication, and data verification.
+
+**Topics:**
+1. Transaction Level Modeling (TLM)
+2. `uvm_analysis_port` and broadcast communication
+3. Passive `uvm_monitor` implementation
+4. `uvm_scoreboard` and comparison logic
+5. `uvm_tlm_analysis_fifo` for expected/actual data buffering
+6. Connecting components via `connect_phase`
+
+#### Files Created in Phase 3:
+- ✅ `05_tlm_ports.md` - Concept documentation for TLM Ports
+- ✅ `06_scoreboards.md` - Concept documentation for Scoreboards
+- ✅ `axi_monitor.sv` / `axi_monitor_SOLUTIONS.sv` - Practice files for Monitors
+- ✅ `axi_scoreboard.sv` / `axi_scoreboard_SOLUTIONS.sv` - Practice files for Scoreboards
+- ✅ `axi_env.sv` / `axi_env_SOLUTIONS.sv` - Practice files for Environment TLM connections
+- ✅ `checkpoint_07.md` - Quiz on TLM & Monitors
+- ✅ `checkpoint_08.md` - Quiz on Scoreboards & Data Checking
+
+#### Action Items:
+- [ ] Complete TODOs in `axi_monitor.sv`
+- [ ] Complete TODOs in `axi_scoreboard.sv`
+- [ ] Complete TODOs in `axi_env.sv`
+- [ ] Answer questions in `checkpoint_07.md`
+- [ ] Answer questions in `checkpoint_08.md`
+- [ ] Review solutions to verify understanding
+
+---
