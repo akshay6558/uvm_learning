@@ -230,3 +230,33 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: [Current Date]
+
+### Session 4: Starting Phase 3 - Scoreboards and Monitors
+
+#### Phase 3 Overview:
+**Goal:** Master passive monitoring, TLM communication, and scoreboard verification.
+
+**Topics:**
+1. Passive Monitors vs Active Drivers
+2. `uvm_analysis_port` and broadcasting
+3. TLM connections in the environment
+4. `uvm_scoreboard` architecture
+5. Comparators and Predictors
+
+#### Files Created in Phase 3:
+- ✅ axi_monitor.sv
+- ✅ axi_scoreboard.sv
+- ✅ multi_agent_env_updated.sv
+- ✅ Concept 2: Monitor Basics & Analysis Ports
+- ✅ Concept 3: Scoreboard Architecture & End-to-End Checking
+- ✅ Checkpoint 07 & 08
+
+#### Next Steps:
+- [ ] Complete TODOs in `axi_monitor.sv`
+- [ ] Complete TODOs in `axi_scoreboard.sv`
+- [ ] Connect components in `multi_agent_env_updated.sv`
+- [ ] Answer Checkpoint 7 & 8 questions
+
+---
