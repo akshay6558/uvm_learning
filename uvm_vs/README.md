@@ -38,21 +38,25 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_scoreboards/
+│   ├── axi_monitor.sv
+│   ├── axi_scoreboard.sv
+│   └── multi_agent_env_updated.sv
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 3 - Scoreboards, Monitors & End-to-End Checking
 
-**Goal:** Generate and send single AXI Write transaction
+**Goal:** Implement passive monitoring, TLM communication, and build a scoreboard for data verification.
 
 **Tasks:**
-- [ ] Complete axi_seq_item.sv (TODO 1-2)
-- [ ] Complete axi_write_seq.sv (TODO 3-4)
-- [ ] Complete axi_driver.sv (TODO 5-8)
-- [ ] Answer Checkpoint Questions
+- [ ] Complete axi_monitor.sv (TODO 1-4)
+- [ ] Complete axi_scoreboard.sv (TODO 1-6)
+- [ ] Complete multi_agent_env_updated.sv (TODO 1-3)
+- [ ] Answer Checkpoint 7 and 8 Questions
 
 ## 📝 Learning Log
 
