@@ -19,14 +19,26 @@ uvm_vs/
 │   │   ├── 01_sequence_basics.md
 │   │   ├── 02_sequencer_architecture.md
 │   │   ├── 03_driver_implementation.md
-│   │   └── 04_response_handling.md
+│   │   ├── 04_response_handling.md
+│   │   ├── 05_sv_oop_basics.md
+│   │   ├── 06_sv_data_structures_and_clone.md
+│   │   └── 07_sv_assertions_coverage.md
 │   └── checkpoints/
 │       ├── checkpoint_01.md          # Phase 1: Sequence Flow
 │       ├── checkpoint_02.md          # Phase 1: Randomization
 │       ├── checkpoint_03.md          # Phase 1: Response Handling
 │       ├── checkpoint_04.md          # Phase 2: Read & Mixed Sequences
 │       ├── checkpoint_05.md          # Phase 2: Slave Components
-│       └── checkpoint_06.md          # Phase 2: Virtual Sequences
+│       ├── checkpoint_06.md          # Phase 2: Virtual Sequences
+│       ├── checkpoint_07.md          # Phase 0: SV OOP & Data Structures
+│       └── checkpoint_08.md          # Phase 0: Assertions & Coverage
+├── phase0_sv_fundamentals/
+│   ├── sv_oop_practice.sv
+│   ├── sv_oop_solution.sv
+│   ├── sv_copy_clone_practice.sv
+│   ├── sv_copy_clone_solution.sv
+│   ├── sv_coverage_practice.sv
+│   └── sv_coverage_solution.sv
 ├── phase1_foundation/
 │   ├── axi_seq_item.sv               # TODO 1-2
 │   ├── axi_write_seq.sv              # TODO 3-4
@@ -44,15 +56,28 @@ uvm_vs/
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 0 - SystemVerilog Fundamentals
+
+**Goal:** Master the core SV features needed for UVM
+
+**Tasks:**
+- [ ] Read `docs/concepts/05_sv_oop_basics.md`
+- [ ] Read `docs/concepts/06_sv_data_structures_and_clone.md`
+- [ ] Read `docs/concepts/07_sv_assertions_coverage.md`
+- [ ] Complete `sv_oop_practice.sv`
+- [ ] Complete `sv_copy_clone_practice.sv`
+- [ ] Complete `sv_coverage_practice.sv`
+- [ ] Answer Checkpoints 07 & 08
+
+## 🎯 Next Phase: Phase 1 - Foundation
 
 **Goal:** Generate and send single AXI Write transaction
 
 **Tasks:**
-- [ ] Complete axi_seq_item.sv (TODO 1-2)
-- [ ] Complete axi_write_seq.sv (TODO 3-4)
-- [ ] Complete axi_driver.sv (TODO 5-8)
-- [ ] Answer Checkpoint Questions
+- [x] Complete axi_seq_item.sv (TODO 1-2)
+- [x] Complete axi_write_seq.sv (TODO 3-4)
+- [x] Complete axi_driver.sv (TODO 5-8)
+- [x] Answer Checkpoint Questions
 
 ## 📝 Learning Log
 

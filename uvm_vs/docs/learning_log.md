@@ -90,6 +90,26 @@
 
 ---
 
+## Date: January 20, 2026
+
+### Session 4: Backtracking to SystemVerilog Fundamentals (Phase 0)
+
+#### Why am I here?
+To solidify my foundation for UVM, I need to thoroughly understand SystemVerilog's OOP, data structures, copy/clone semantics, and assertions/coverage. Without this knowledge, debugging complex UVM environments becomes difficult.
+
+#### What I Plan to Learn:
+1. **OOP Features**: Classes, inheritance, polymorphism, and virtualization.
+2. **Data Structures**: Queues, dynamic arrays, associative arrays.
+3. **Copy/Clone**: Differentiating shallow and deep copies. Custom implementation.
+4. **Assertions & Coverage**: Using SVA and functional coverage metrics.
+
+#### Action Items:
+- [ ] Read concepts 05, 06, 07 in `docs/concepts/`
+- [ ] Complete practice exercises in `phase0_sv_fundamentals/`
+- [ ] Answer Checkpoints 07 and 08
+
+---
+
 ## Date: January 18, 2026
 
 ### Session 3: Starting Phase 2 - Multi-Agent Coordination
