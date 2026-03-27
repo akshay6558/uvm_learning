@@ -230,3 +230,31 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: January 20, 2026
+
+### Session 4: Starting Phase 3 - SystemVerilog OOP & Data Structures
+
+#### Phase 3 Overview:
+**Goal:** Master SystemVerilog Object-Oriented Programming (OOP) fundamentals, Copy/Clone semantics, and advanced Data Structures for verification.
+
+**Topics:**
+1. OOP Basics (Classes, Inheritance, Polymorphism, Encapsulation)
+2. Object Copying (Shallow vs Deep Copy, Clone method)
+3. Advanced Data Structures (Queues, Dynamic Arrays, Associative Arrays)
+
+#### Files to Create in Phase 3:
+- `practice_oop_basics.sv` - Hands-on practice for OOP concepts
+- `practice_copy_clone.sv` - Exercises for shallow vs deep copy
+- `practice_data_structures.sv` - Practice using SV data structures
+- `README_PHASE3.md` - Phase documentation and objectives
+- Concept Docs: `02_sv_oop_basics.md`, `03_sv_copy_clone.md`, `04_sv_data_structures.md`
+- Checkpoints: `checkpoint_07.md`, `checkpoint_08.md`
+
+#### Next Steps:
+- [ ] Read concept documents on OOP, Copy/Clone, and Data Structures
+- [ ] Complete practice exercises (fill in TODOs)
+- [ ] Compare answers against provided solutions
+- [ ] Answer Checkpoints 07 & 08
+
+---

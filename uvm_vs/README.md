@@ -38,14 +38,36 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_sv_oop/
+│   ├── README_PHASE3.md
+│   ├── practice_oop_basics.sv
+│   ├── practice_oop_basics_solution.sv
+│   ├── practice_copy_clone.sv
+│   ├── practice_copy_clone_solution.sv
+│   ├── practice_data_structures.sv
+│   └── practice_data_structures_solution.sv
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 3 - SystemVerilog OOP & Data Structures
 
+**Goal:** Master SystemVerilog Object-Oriented Programming (OOP) fundamentals, Copy/Clone semantics, and advanced Data Structures for verification.
+
+**Tasks:**
+- [ ] Complete practice_oop_basics.sv
+- [ ] Complete practice_copy_clone.sv
+- [ ] Complete practice_data_structures.sv
+- [ ] Answer Checkpoint 07 & 08 Questions
+
+## 🎯 Previous Phases
+
+### Phase 2 - Advanced Multi-Agent
+**Goal:** Master multiple sequences and multi-agent coordination
+
+### Phase 1 - Foundation
 **Goal:** Generate and send single AXI Write transaction
 
 **Tasks:**
