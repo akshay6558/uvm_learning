@@ -230,3 +230,29 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: [Current Date]
+
+### Session 4: Starting Phase 3 - Scoreboards & Data Integrity
+
+#### Phase 3 Overview:
+**Goal:** Master UVM scoreboards and data integrity verification using TLM FIFOs.
+
+**Topics:**
+1. Scoreboard architecture and UVM component phases.
+2. Using `uvm_tlm_analysis_fifo` to decouple monitors from checking logic.
+3. Implementing custom data comparison logic (Predictor + Comparator).
+4. Error reporting and summary statistics inside the scoreboard.
+
+#### Files Created in Phase 3:
+- ✅ axi_scoreboard.sv - Practice scoreboard component.
+- ✅ axi_scoreboard_solution.sv - Complete reference solution.
+- ✅ 05_scoreboard_basics.md - Theory on scoreboards.
+- ✅ 06_tlm_fifos.md - Theory on TLM Analysis FIFOs.
+- ✅ checkpoint_07.md - Knowledge check for scoreboards.
+- ✅ checkpoint_07_SOLUTIONS.md - Checkpoint answers.
+
+#### Next Steps:
+- [ ] Complete `axi_scoreboard.sv` TODOs.
+- [ ] Answer `checkpoint_07.md`.
+- [ ] Compare answers and code to solutions.
