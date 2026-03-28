@@ -223,6 +223,33 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Explanations of why wrong answers are incorrect
 - Corrected code examples provided
 
+---
+
+## Date: [Current Date]
+
+### Session 4: Starting Phase 3 - Monitors, Scoreboards & TLM
+
+#### Phase 3 Overview:
+**Goal:** Build observers (monitors), predictors, comparators (scoreboards), and connect them using TLM (Transaction Level Modeling).
+
+**Topics:**
+1. Monitors: Passive bus observation
+2. TLM Analysis Ports: Broadcasting transactions non-blockingly
+3. Scoreboards: The predictor-comparator architecture
+4. Environment Integration: Connecting components in the `connect_phase`
+
+#### Learning Path:
+- Start with `axi_monitor.sv` to understand bus observation and transaction broadcasting.
+- Move to `axi_scoreboard.sv` to learn how to receive, predict, and compare transactions.
+- Conclude with `axi_env.sv` to tie the components together using TLM connections.
+
+#### Action Items:
+- [ ] Complete TODO 1 in axi_monitor.sv
+- [ ] Answer Checkpoint 7
+- [ ] Complete TODO 2 in axi_scoreboard.sv
+- [ ] Complete TODO 3 in axi_env.sv
+- [ ] Answer Checkpoint 8
+
 #### Learning Style:
 - Goal-based approach
 - Hands-on practice with TODOs
