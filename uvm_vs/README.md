@@ -26,7 +26,8 @@ uvm_vs/
 │       ├── checkpoint_03.md          # Phase 1: Response Handling
 │       ├── checkpoint_04.md          # Phase 2: Read & Mixed Sequences
 │       ├── checkpoint_05.md          # Phase 2: Slave Components
-│       └── checkpoint_06.md          # Phase 2: Virtual Sequences
+│       ├── checkpoint_06.md          # Phase 2: Virtual Sequences
+│       └── checkpoint_07.md          # Phase 3: TLM & Scoreboards
 ├── phase1_foundation/
 │   ├── axi_seq_item.sv               # TODO 1-2
 │   ├── axi_write_seq.sv              # TODO 3-4
@@ -38,21 +39,26 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_scoreboards/
+│   ├── axi_monitor.sv                # TODO 1: Monitor TLM
+│   ├── axi_scoreboard.sv             # TODO 2: Scoreboard comparison
+│   └── axi_env.sv                    # TODO 3: TLM connection
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 3 - TLM and Scoreboards
 
-**Goal:** Generate and send single AXI Write transaction
+**Goal:** Monitor transactions and verify them using a scoreboard.
 
 **Tasks:**
-- [ ] Complete axi_seq_item.sv (TODO 1-2)
-- [ ] Complete axi_write_seq.sv (TODO 3-4)
-- [ ] Complete axi_driver.sv (TODO 5-8)
-- [ ] Answer Checkpoint Questions
+- [ ] Understand TLM concepts in `docs/concepts/02_tlm_and_scoreboards.md`
+- [ ] Complete axi_monitor.sv (TODO 1)
+- [ ] Complete axi_scoreboard.sv (TODO 2)
+- [ ] Complete axi_env.sv (TODO 3)
+- [ ] Answer Checkpoint 7 Questions
 
 ## 📝 Learning Log
 

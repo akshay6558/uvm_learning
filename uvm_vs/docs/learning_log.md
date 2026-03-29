@@ -230,3 +230,30 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: January 20, 2026
+
+### Session 4: Starting Phase 3 - TLM & Scoreboards
+
+#### Phase 3 Overview:
+**Goal:** Master Transaction Level Modeling (TLM) communication, create monitors, and verify transactions via scoreboards.
+
+**Topics:**
+1. TLM Analysis Ports and Exports
+2. Building a UVM Monitor
+3. Building a UVM Scoreboard with comparison logic
+4. Connecting TLM components in the Environment
+
+#### Planned Work:
+- [ ] Read `02_tlm_and_scoreboards.md`
+- [ ] Complete `axi_monitor.sv` (TODO 1)
+- [ ] Complete `axi_scoreboard.sv` (TODO 2)
+- [ ] Complete `axi_env.sv` (TODO 3)
+- [ ] Complete `checkpoint_07.md`
+
+#### Expectations:
+- Need to understand how monitors broadcast passively compared to drivers.
+- Need to grasp how the scoreboard receives data and verifies it.
+- Expecting to learn `uvm_analysis_port` and `uvm_analysis_imp`.
+
+---
