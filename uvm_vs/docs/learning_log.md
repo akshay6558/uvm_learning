@@ -1,5 +1,27 @@
 # Learning Log
 
+## Date: January 20, 2026
+
+### Session 4: Going Back to Basics (Phase 0)
+
+#### Why Phase 0?
+Realized that jumping straight into UVM without a rock-solid understanding of SystemVerilog OOP and Data Structures was causing confusion. So, I created a new starting point to master these fundamentals before moving on.
+
+#### What Was Created:
+- ✅ `phase0_sv_basics/` directory established.
+- ✅ `sv_oop_practice.sv` & `sv_oop_solution.sv`: Focuses on class inheritance, polymorphism, and the crucial copy vs clone pattern.
+- ✅ `sv_data_structures_practice.sv` & `sv_data_structures_solution.sv`: Focuses on queues for FIFOs, dynamic arrays for payloads, and associative arrays for memory modeling.
+- ✅ `docs/concepts/02_sv_oop_basics.md` with memory map and flowchart visualizations.
+- ✅ `docs/concepts/03_sv_data_structures.md`.
+- ✅ `checkpoint_07.md` added to test knowledge on deep copy, Clone pattern, and associative arrays.
+
+#### Action Items for Phase 0:
+- [ ] Complete all TODOs in `sv_oop_practice.sv`.
+- [ ] Complete all TODOs in `sv_data_structures_practice.sv`.
+- [ ] Pass Checkpoint 7.
+
+---
+
 ## Date: January 15, 2026
 
 ### Session 1: Understanding Sequence-Sequencer-Driver Flow
