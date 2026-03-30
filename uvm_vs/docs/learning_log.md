@@ -230,3 +230,33 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: [Current Date]
+
+### Session 4: Starting Phase 3 - SystemVerilog Basics & UVM Fundamentals
+
+#### Phase 3 Overview:
+**Goal:** Build a solid foundation in SystemVerilog language constructs and core UVM concepts before proceeding to advanced AXI sequences.
+
+**Topics:**
+1. Object-Oriented Programming (Classes, Polymorphism, copy vs clone)
+2. Data Structures (Queues, Dynamic/Associative Arrays)
+3. Assertions (Immediate and Concurrent)
+4. Coverage (Covergroups, Coverpoints, Cross Coverage)
+5. UVM configuration (`uvm_config_db`)
+6. UVM Component Hierarchy (Agents, Sequencers, Drivers, Monitors)
+
+#### Files Created in Phase 3:
+- ✅ `docs/concepts/02_sv_oops.md` through `07_uvm_components.md`
+- ✅ Practice templates in `phase3_systemverilog_basics/`
+- ✅ Solutions in `phase3_systemverilog_basics/`
+- ✅ Checkpoints 07 and 08 in `docs/checkpoints/`
+
+#### Action Items:
+- [ ] Complete `sv_oops_practice.sv`
+- [ ] Complete `sv_data_structs_practice.sv`
+- [ ] Complete `sv_assertions_practice.sv`
+- [ ] Complete `sv_coverage_practice.sv`
+- [ ] Answer Checkpoints 07 & 08
+
+---

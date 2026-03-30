@@ -38,13 +38,29 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_systemverilog_basics/      # TODO Practice files
+│   ├── sv_oops_practice.sv
+│   ├── sv_data_structs_practice.sv
+│   ├── sv_assertions_practice.sv
+│   └── sv_coverage_practice.sv
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 3 - SystemVerilog Basics & UVM Fundamentals
+
+**Goal:** Master the underlying language constructs (OOP, Data Structures, Assertions, Coverage) and core UVM concepts before diving deeper into complex AXI protocols.
+
+**Tasks:**
+- [ ] Complete sv_oops_practice.sv
+- [ ] Complete sv_data_structs_practice.sv
+- [ ] Complete sv_assertions_practice.sv
+- [ ] Complete sv_coverage_practice.sv
+- [ ] Answer Checkpoint 07 & 08 Questions
+
+## 🎯 Previous Phase: Phase 1 - Foundation
 
 **Goal:** Generate and send single AXI Write transaction
 
