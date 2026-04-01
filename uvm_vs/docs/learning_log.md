@@ -230,3 +230,23 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: January 20, 2026
+
+### Session 4: Starting Phase 3 - SystemVerilog Basics
+
+#### Phase 3 Overview:
+**Goal:** Solidify core SystemVerilog fundamentals to aid in UVM comprehension.
+
+**Topics:**
+1. OOP concepts (Classes, Polymorphism, Inheritance)
+2. Data structures (Queues, dynamic arrays, associative arrays)
+3. Object duplication (Copy/Clone mechanisms)
+4. Assertions and Coverage (SVA and Covergroups)
+
+#### Next Steps:
+- [ ] Review documentation `02_sv_oop_basics.md` to `05_sv_assertions_coverage.md`.
+- [ ] Attempt Checkpoint 7 and 8.
+- [ ] Complete practice exercises.
+
+---
