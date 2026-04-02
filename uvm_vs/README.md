@@ -38,21 +38,26 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_sv_oop/
+│   ├── README_PHASE3.md
+│   ├── sv_oop_practice.sv
+│   ├── sv_oop_solution.sv
+│   ├── sv_data_structures_practice.sv
+│   └── sv_data_structures_solution.sv
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 3 - SV OOP & Data Structures
 
-**Goal:** Generate and send single AXI Write transaction
+**Goal:** Master SystemVerilog Object-Oriented Programming and Data Structures
 
 **Tasks:**
-- [ ] Complete axi_seq_item.sv (TODO 1-2)
-- [ ] Complete axi_write_seq.sv (TODO 3-4)
-- [ ] Complete axi_driver.sv (TODO 5-8)
-- [ ] Answer Checkpoint Questions
+- [ ] Complete sv_oop_practice.sv TODOs
+- [ ] Complete sv_data_structures_practice.sv TODOs
+- [ ] Answer Checkpoint 7 Questions
 
 ## 📝 Learning Log
 
