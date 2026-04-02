@@ -230,3 +230,23 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: January 20, 2026
+
+### Session 4: Starting Phase 3 - Scoreboards and TLM
+
+#### Phase 3 Overview:
+**Goal:** Master TLM interfaces and build a UVM Scoreboard
+
+**Topics:**
+1. Transaction Level Modeling (TLM)
+2. `uvm_analysis_port` and `uvm_analysis_imp`
+3. Scoreboard architecture and data prediction
+4. Comparing expected vs actual results
+
+#### Action Items:
+- [ ] Read concepts/02_tlm_and_scoreboards.md
+- [ ] Implement `axi_scoreboard.sv` (TODO 1-4)
+- [ ] Complete Checkpoint 07
+
+---
