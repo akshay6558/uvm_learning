@@ -230,3 +230,35 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current
+
+### Session 4: Starting Phase 3 - SystemVerilog Basics & UVM Foundations
+
+#### Phase 3 Overview:
+**Goal:** Master the essential SystemVerilog language features that act as the foundation for writing UVM code.
+
+**Topics:**
+1. Object-Oriented Programming (Classes, inheritance, polymorphism)
+2. Data Structures (Dynamic arrays, associative arrays, queues)
+3. Copy & Clone Methodology (Deep vs. Shallow copying in UVM)
+4. SystemVerilog Assertions (Immediate and concurrent properties)
+5. Functional Coverage (Covergroups, coverpoints, crosses)
+
+#### Files Created in Phase 3:
+- ✅ `sv_oop_basics.sv` - Practice and solution files for OOP.
+- ✅ `sv_data_structures.sv` - Practice and solution files for arrays and queues.
+- ✅ `sv_copy_clone.sv` - Practice and solution files demonstrating why `clone()` is critical.
+- ✅ `sv_assertions_coverage.sv` - Practice and solution files for SVA and CDV.
+- ✅ `05_sv_oop_and_data_structures.md` - Theory with Mermaid diagrams.
+- ✅ `06_sv_copy_clone_mechanisms.md` - Theory showing reference vs value copying.
+- ✅ `07_sv_assertions_and_coverage.md` - Theory on verification intent.
+- ✅ `checkpoint_07.md` - Q&A for Phase 3 evaluation.
+
+#### Next Steps:
+- [ ] Complete the TODOs in the 4 new practice files.
+- [ ] Compare answers with `_SOLUTIONS.sv` files.
+- [ ] Read the theory markdown files to cement visual understanding.
+- [ ] Answer Checkpoint 07 questions.
+
+---
