@@ -230,3 +230,29 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: [Current Date]
+
+### Session 4: Starting Phase 3 - Scoreboards & Checking
+
+#### Phase 3 Overview:
+**Goal:** Build Monitors, Scoreboards, and use TLM ports for verification
+
+**Topics:**
+1. Monitor Architecture & Implementation
+2. TLM Communication (Analysis Ports/Exports)
+3. Scoreboard Design (In-order vs Out-of-order checking)
+4. Data Integrity and Protocol Verification
+
+#### Files to Create/Study:
+- `axi_monitor.sv`
+- `axi_scoreboard.sv`
+- Concept Docs: `02_tlm_communication.md`, `03_monitor_architecture.md`, `04_scoreboard_design.md`
+- Checkpoints: `07_monitor_tlm`, `08_scoreboard`
+
+#### Next Steps:
+- [ ] Understand TLM ports and how to broadcast/receive transactions.
+- [ ] Implement the `axi_monitor.sv` logic.
+- [ ] Implement the `axi_scoreboard.sv` checking logic.
+
+---
