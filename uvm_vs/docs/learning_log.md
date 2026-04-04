@@ -230,3 +230,35 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current
+
+### Session 4: Starting Phase 3 - Scoreboards and Predictors
+
+#### Phase 3 Overview:
+**Goal:** Master the analysis portion of UVM by implementing a reference model and scoreboard.
+
+**Topics:**
+1. TLM (Transaction Level Modeling) Analysis Ports
+2. Predictors (Reference Models)
+3. Scoreboards
+4. UVM FIFOs (`uvm_tlm_analysis_fifo`)
+
+#### Files Created in Phase 3:
+- ✅ `README_PHASE3.md` - Phase 3 structure and instructions
+- ✅ `05_scoreboard_basics.md` - Theory on scoreboard concepts
+- ✅ `06_tlm_analysis_ports.md` - Theory on TLM broadcast communication
+- ✅ `checkpoint_07.md` (and solutions) - TLM & Predictors knowledge check
+- ✅ `checkpoint_08.md` (and solutions) - Scoreboards & FIFOs knowledge check
+- ✅ `axi_predictor.sv` (and solutions) - Hands-on practice for creating a Predictor
+- ✅ `axi_scoreboard.sv` (and solutions) - Hands-on practice for creating a Scoreboard
+
+#### Next Steps for Phase 3:
+- [ ] Read concepts 05 and 06
+- [ ] Complete Checkpoint 07
+- [ ] Complete `axi_predictor.sv` TODOs
+- [ ] Complete Checkpoint 08
+- [ ] Complete `axi_scoreboard.sv` TODOs
+- [ ] Compare implementations against solution files
+
+---
