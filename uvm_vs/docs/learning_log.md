@@ -230,3 +230,33 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: January 20, 2026
+
+### Session 4: Starting Phase 3 - UVM Components & Configuration
+
+#### Phase 3 Overview:
+**Goal:** Master UVM structural components, configuration database, and sequencer types.
+
+**Topics:**
+1. Difference between `uvm_component` and `uvm_object`
+2. Using `uvm_config_db` effectively
+3. Building a proper `uvm_monitor` with analysis ports
+4. Active vs Passive `uvm_agent` configurations
+5. Understanding `m_sequencer` vs `p_sequencer`
+
+#### Files Created in Phase 3:
+- ✅ axi_env_config.sv - Configuration object
+- ✅ axi_monitor.sv - Passive monitoring component
+- ✅ axi_agent.sv - Container for driver, sequencer, monitor
+- ✅ p_sequencer_example.sv - Example of accessing custom sequencer fields
+
+#### Phase 3 Completion Status:
+- [ ] Complete axi_env_config.sv
+- [ ] Complete axi_monitor.sv
+- [ ] Complete axi_agent.sv
+- [ ] Complete p_sequencer_example.sv
+- [ ] Answer checkpoint 07
+- [ ] Answer checkpoint 08
+
+---
