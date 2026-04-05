@@ -44,7 +44,18 @@ uvm_vs/
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 3 - SystemVerilog Fundamentals
+
+**Goal:** Master core SystemVerilog concepts essential for UVM (OOP, Data Structures, Copy/Clone, Assertions, Coverage)
+
+**Tasks:**
+- [ ] Read concept docs (`05` through `08` in `docs/concepts/`)
+- [ ] Complete practice file `sv_oop_practice.sv`
+- [ ] Complete practice file `sv_copy_clone_practice.sv`
+- [ ] Complete practice file `sv_assertions_coverage_practice.sv`
+- [ ] Answer Checkpoint 07 & 08
+
+## ⏳ Previous Phase: Phase 1 - Foundation
 
 **Goal:** Generate and send single AXI Write transaction
 
