@@ -230,3 +230,44 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: February 20, 2026
+
+### Session 4: Starting Phase 3 - SystemVerilog Fundamentals
+
+#### Phase 3 Overview:
+**Goal:** Solidify the bedrock SystemVerilog concepts required for advanced UVM environments. Before diving into complex UVM scoreboards and virtual sequencers, it's critical to understand OOP, copying vs cloning, and coverage.
+
+**Topics:**
+1. Object-Oriented Programming (Classes, Inheritance, Polymorphism)
+2. Advanced Data Structures (Queues, Dynamic Arrays, Associative Arrays)
+3. Object Copying & Cloning (Shallow vs Deep Copy, UVM `clone()`)
+4. SystemVerilog Assertions (Immediate vs Concurrent)
+5. Functional Coverage (Covergroups, Coverpoints, Bins)
+
+#### Files Created in Phase 3:
+- ✅ `docs/concepts/05_sv_oop_fundamentals.md` - OOP with Mermaid flowcharts
+- ✅ `docs/concepts/06_sv_data_structures.md` - Memory maps for queues and arrays
+- ✅ `docs/concepts/07_sv_copy_clone.md` - Visualizing shallow vs deep copies
+- ✅ `docs/concepts/08_sv_assertions_coverage.md` - SVA and coverage techniques
+- ✅ `phase3_sv_fundamentals/sv_oop_practice.sv` - Practice for inheritance/polymorphism
+- ✅ `phase3_sv_fundamentals/sv_copy_clone_practice.sv` - Practice for `do_copy()` implementation
+- ✅ `phase3_sv_fundamentals/sv_assertions_coverage_practice.sv` - Practice for concurrent assertions and covergroups
+
+#### Phase 3 Checkpoints Created:
+- ✅ `checkpoint_07.md` - OOP & Data Structures
+- ✅ `checkpoint_08.md` - Copy/Clone, SVA, Coverage
+
+#### Phase 3 Completion Status:
+- [ ] 📖 Read all concept documentation (05-08)
+- [ ] 💻 Complete `sv_oop_practice.sv`
+- [ ] 💻 Complete `sv_copy_clone_practice.sv`
+- [ ] 💻 Complete `sv_assertions_coverage_practice.sv`
+- [ ] 📝 Answer `checkpoint_07.md`
+- [ ] 📝 Answer `checkpoint_08.md`
+
+#### Action Items:
+- [ ] Review solutions for practice files to verify deep copy logic is correct.
+- [ ] Test the concurrent assertion logic in `sv_assertions_coverage_practice.sv`.
+
+---
