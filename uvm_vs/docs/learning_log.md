@@ -1,5 +1,21 @@
 # Learning Log
 
+## Date: January 20, 2026
+
+### Session 4: Phase 0 - SystemVerilog Foundation Setup
+
+#### What I Completed Today:
+- ✅ Setup Phase 0 environment for SystemVerilog basics.
+- ✅ Created concepts docs for OOP, Data Structures, Copy/Clone, Assertions, and Coverage.
+- ✅ Created checkpoint 00 to test understanding before UVM.
+- ✅ Created practice scripts in `phase0_sv_basics/` for hands on SV coding.
+
+#### Next Steps:
+- [ ] Review Phase 0 concepts.
+- [ ] Complete Phase 0 checkpoints and practice files.
+
+---
+
 ## Date: January 15, 2026
 
 ### Session 1: Understanding Sequence-Sequencer-Driver Flow
