@@ -1,5 +1,32 @@
 # Learning Log
 
+## Date: (Current Date)
+
+### Session 4: Back to Basics (Phase 0) & UVM Mechanics (Phase 3) Setup
+
+#### What I Created Today:
+1. **Phase 0: SystemVerilog Foundation**
+   - Created practice files and solutions for:
+     - Object-Oriented Programming (OOP) and copy vs clone
+     - Data Structures (Queues, dynamic arrays, associative arrays)
+     - SystemVerilog Assertions (Immediate and Concurrent)
+     - Functional Coverage (Covergroups, coverpoints, bins)
+   - Created Checkpoint 00 to test understanding.
+   - Authored concept guide `00_sv_foundation.md` with Mermaid visual aids.
+
+2. **Phase 3: UVM Components Deep Dive**
+   - Initialized `phase3_uvm_components` directory.
+   - Authored concept guide `02_uvm_components.md` explaining:
+     - `uvm_config_db` usage for type-safe resource passing.
+     - `uvm_monitor` passive operation rules.
+     - Sequencer hierarchy: `m_sequencer` vs `p_sequencer`.
+
+#### Next Steps:
+- Complete the TODOs in Phase 0.
+- Review Phase 3 documentation and start implementing a passive monitor and practicing with config_db.
+
+---
+
 ## Date: January 15, 2026
 
 ### Session 1: Understanding Sequence-Sequencer-Driver Flow
