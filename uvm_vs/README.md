@@ -38,21 +38,28 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_scoreboards/
+│   ├── README_PHASE3.md
+│   ├── axi_monitor.sv
+│   ├── axi_monitor_SOLUTIONS.sv
+│   ├── axi_scoreboard.sv
+│   └── axi_scoreboard_SOLUTIONS.sv
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 3 - Monitors and Scoreboards
 
-**Goal:** Generate and send single AXI Write transaction
+**Goal:** Implement passive observation and expected vs. actual data checking.
 
 **Tasks:**
-- [ ] Complete axi_seq_item.sv (TODO 1-2)
-- [ ] Complete axi_write_seq.sv (TODO 3-4)
-- [ ] Complete axi_driver.sv (TODO 5-8)
-- [ ] Answer Checkpoint Questions
+- [ ] Read concepts in `02_analysis_ports_and_monitors.md` and `03_scoreboards.md`
+- [ ] Complete `axi_monitor.sv` in `phase3_scoreboards/`
+- [ ] Complete Checkpoint 07
+- [ ] Complete `axi_scoreboard.sv` in `phase3_scoreboards/`
+- [ ] Complete Checkpoint 08
 
 ## 📝 Learning Log
 
