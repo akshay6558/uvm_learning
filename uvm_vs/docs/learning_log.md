@@ -230,3 +230,34 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: [Current Date]
+
+### Session 4: Starting Phase 3 - Monitors and Scoreboards
+
+#### Phase 3 Overview:
+**Goal:** Implement passive observation and expected vs. actual checking.
+
+**Topics:**
+1. Monitors and their passive role
+2. Analysis Ports and TLM broadcasting
+3. Scoreboards and reference models
+4. TLM Analysis FIFOs for buffering
+
+#### Files Created in Phase 3:
+- ✅ `phase3_scoreboards/README_PHASE3.md` - Phase objectives
+- ✅ `phase3_scoreboards/axi_monitor.sv` - Practice monitor
+- ✅ `phase3_scoreboards/axi_monitor_SOLUTIONS.sv` - Solution monitor
+- ✅ `phase3_scoreboards/axi_scoreboard.sv` - Practice scoreboard
+- ✅ `phase3_scoreboards/axi_scoreboard_SOLUTIONS.sv` - Solution scoreboard
+- ✅ `docs/concepts/02_analysis_ports_and_monitors.md` - Monitor theory
+- ✅ `docs/concepts/03_scoreboards.md` - Scoreboard theory
+- ✅ `docs/checkpoints/checkpoint_07.md` - Monitor checkpoint
+- ✅ `docs/checkpoints/checkpoint_08.md` - Scoreboard checkpoint
+
+#### Next Steps:
+- [ ] Review monitor and scoreboard theory
+- [ ] Complete TODOs in `axi_monitor.sv`
+- [ ] Complete Checkpoint 07
+- [ ] Complete TODOs in `axi_scoreboard.sv`
+- [ ] Complete Checkpoint 08
