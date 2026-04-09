@@ -230,3 +230,28 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: January 20, 2026
+
+### Session 4: Starting Phase 3 - Scoreboards and TLM
+
+#### Phase 3 Overview:
+**Goal:** Master TLM communication, Scoreboards, and Coverage
+
+**Topics:**
+1. Transaction Level Modeling (TLM)
+2. Analysis Ports and Exports
+3. Scoreboard Architecture (In-order vs. Out-of-order)
+4. Associative Arrays for transaction tracking
+5. Functional Coverage
+
+#### Files Created in Phase 3:
+- ✅ `docs/concepts/02_tlm_communication.md`
+- ✅ `docs/concepts/03_scoreboard_architecture.md`
+- ✅ `phase3_scoreboards/axi_scoreboard.sv`
+- ✅ `phase3_scoreboards/axi_coverage.sv`
+
+#### Next Steps:
+- [ ] Complete TODOs in `axi_scoreboard.sv`
+- [ ] Complete TODOs in `axi_coverage.sv`
+- [ ] Answer Checkpoints 07 and 08
