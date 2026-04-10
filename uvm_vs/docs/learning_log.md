@@ -230,3 +230,31 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current
+
+### Session 4: Structuring the Next Phases
+
+#### Roadmap Updates:
+Realized the need for a stronger foundational understanding before diving deeper into advanced UVM sequences and the full AXI protocol. Added two new phases to bridge the gap.
+
+**Phase 3: SystemVerilog Foundation**
+- Object-Oriented Programming (OOP) in SV (Classes, Inheritance, Polymorphism)
+- Data Structures (Dynamic Arrays, Associative Arrays, Queues)
+- Copy vs Clone (Deep Copy vs Shallow Copy)
+- Assertions (Immediate and Concurrent) and Functional Coverage
+
+**Phase 4: UVM Architecture Components**
+- Understanding `uvm_config_db` for passing interfaces and configurations
+- Active vs Passive Agents and the role of the Monitor
+- Analysis Ports and Observer Pattern
+- Sequencer Architecture: Generic `m_sequencer` vs custom `p_sequencer` (`uvm_declare_p_sequencer`)
+
+#### Next Steps:
+- [ ] Read through the concept markdown files (02 through 08) in `docs/concepts/`
+- [ ] Complete the TODOs in the SV practice files located in `phase3_sv_foundation/`
+- [ ] Complete Checkpoint 07
+- [ ] Complete the TODOs in the UVM practice files located in `phase4_uvm_architecture/`
+- [ ] Complete Checkpoint 08
+
+---
