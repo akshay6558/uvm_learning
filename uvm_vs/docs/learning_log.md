@@ -230,3 +230,36 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current
+
+### Session 4: Starting Phase 3 - TLM Communication & Scoreboards
+
+#### Phase 3 Overview:
+**Goal:** Master passive observation, TLM communication, and data checking mechanisms.
+
+**Topics:**
+1. Monitors and passive observation
+2. TLM Analysis Ports and Exports
+3. TLM Analysis FIFOs
+4. Scoreboard architecture and comparison logic
+
+#### Files Created in Phase 3:
+- ✅ `README_PHASE3.md` - Phase objectives and instructions
+- ✅ `axi_monitor.sv` - Practice file for monitor logic
+- ✅ `axi_scoreboard.sv` - Practice file for scoreboard logic
+- ✅ `axi_monitor_SOLUTIONS.sv` - Solution for monitor
+- ✅ `axi_scoreboard_SOLUTIONS.sv` - Solution for scoreboard
+
+#### Theory & Checkpoints:
+- ✅ `docs/concepts/05_tlm_communication.md` - TLM concepts
+- ✅ `docs/concepts/06_scoreboard_design.md` - Scoreboard architecture
+- ✅ `docs/checkpoints/checkpoint_07.md` - TLM and Scoreboards Q&A
+
+#### Next Steps:
+- [ ] Review Phase 3 theory concepts
+- [ ] Complete `axi_monitor.sv` TODOs
+- [ ] Complete `axi_scoreboard.sv` TODOs
+- [ ] Answer `checkpoint_07.md` questions
+
+---
