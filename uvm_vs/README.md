@@ -38,21 +38,31 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_sv_foundation/
+│   ├── README_PHASE3.md
+│   ├── sv_oop.sv
+│   ├── sv_data_structures.sv
+│   ├── sv_copy_clone.sv
+│   └── sv_assertions_coverage.sv
+├── phase4_uvm_architecture/
+│   ├── README_PHASE4.md
+│   ├── uvm_config_db_practice.sv
+│   └── uvm_monitor_agent_practice.sv
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 3 & 4 - SV Foundation & UVM Architecture
 
-**Goal:** Generate and send single AXI Write transaction
+**Goal:** Master SystemVerilog OOP basics and UVM structural components
 
 **Tasks:**
-- [ ] Complete axi_seq_item.sv (TODO 1-2)
-- [ ] Complete axi_write_seq.sv (TODO 3-4)
-- [ ] Complete axi_driver.sv (TODO 5-8)
-- [ ] Answer Checkpoint Questions
+- [ ] Complete SystemVerilog Foundation practice files in `phase3_sv_foundation/`
+- [ ] Answer Checkpoint 07 Questions
+- [ ] Complete UVM Architecture practice files in `phase4_uvm_architecture/`
+- [ ] Answer Checkpoint 08 Questions
 
 ## 📝 Learning Log
 
