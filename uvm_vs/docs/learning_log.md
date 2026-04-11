@@ -230,3 +230,31 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current
+
+### Session 4: Starting Phase 3 - Monitors & Scoreboards
+
+#### Phase 3 Overview:
+**Goal:** Master passive observation, analysis ports, and result checking.
+
+**Topics:**
+1. Monitors vs. Drivers
+2. Analysis Ports (`uvm_analysis_port`)
+3. Scoreboards & Comparators
+4. Golden Model implementation (Associative Arrays)
+
+#### Files Created in Phase 3:
+- ✅ `README_PHASE3.md` - Phase 3 documentation
+- ✅ `axi_monitor.sv` - Monitor template (TODOs 1-3)
+- ✅ `axi_scoreboard.sv` - Scoreboard template (TODOs 4-6)
+- ✅ Concepts `02_monitors_analysis_ports.md` & `03_scoreboards_comparators.md`
+- ✅ Checkpoint 7: Monitors & Scoreboards
+
+#### Action Items:
+- [ ] Complete TODOs in `axi_monitor.sv`
+- [ ] Complete TODOs in `axi_scoreboard.sv`
+- [ ] Read new concept documentation
+- [ ] Answer Checkpoint 7 questions
+
+---
