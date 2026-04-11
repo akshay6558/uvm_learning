@@ -1,5 +1,33 @@
 # Learning Log
 
+## Date: January 20, 2026
+
+### Session 4: SystemVerilog Fundamentals (Phase 0 Setup)
+
+#### What I Learned Today:
+1. **Adding Phase 0:**
+   - Realized the need for a strong SystemVerilog foundation before diving deep into UVM.
+   - Created `phase0_sv_fundamentals` directory.
+
+2. **Key Concepts Documented:**
+   - Object-Oriented Programming basics (Classes, Objects, Handles, Polymorphism).
+   - Data Structures (Dynamic Arrays, Queues, Associative Arrays).
+   - Copy vs. Clone patterns (Shallow vs Deep Copy, Clone method).
+   - Assertions and Coverage (SVA and Functional Coverage bins).
+
+3. **Practice Materials Added:**
+   - `sv_oop_practice.sv` for hand-on OOP coding.
+   - `sv_copy_clone_practice.sv` for implementing deep copy.
+   - `checkpoint_00.md` for testing SV knowledge.
+   - Included Mermaid diagrams for better visualization of memory maps and class hierarchies.
+
+#### Next Steps:
+- [ ] Complete Phase 0 practice files
+- [ ] Take Checkpoint 00
+- [ ] Proceed to Phase 1 (AXI Sequence Item)
+
+---
+
 ## Date: January 15, 2026
 
 ### Session 1: Understanding Sequence-Sequencer-Driver Flow
