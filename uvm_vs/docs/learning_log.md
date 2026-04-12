@@ -223,6 +223,27 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Explanations of why wrong answers are incorrect
 - Corrected code examples provided
 
+---
+
+## Date: [Current Date]
+
+### Session 4: Starting Phase 3 - Scoreboards & Monitors
+
+#### Phase 3 Overview:
+**Goal:** Implement passive monitoring and data checking using Scoreboards and Analysis Ports.
+
+**Topics:**
+1. Monitors and their role in the Verification Environment.
+2. UVM Analysis Ports for TLM communication.
+3. Scoreboard architecture and data checking logic.
+4. Handling out-of-order transactions (e.g., AXI IDs).
+
+#### Files to Create in Phase 3:
+- [ ] `axi_monitor.sv` - Monitor component.
+- [ ] `axi_scoreboard.sv` - Scoreboard component.
+- [ ] `checkpoint_07.md` - Monitor concepts.
+- [ ] `checkpoint_08.md` - Scoreboard concepts.
+
 #### Learning Style:
 - Goal-based approach
 - Hands-on practice with TODOs
