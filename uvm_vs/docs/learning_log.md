@@ -230,3 +230,26 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current
+
+### Session 4: Back to Basics - SystemVerilog Foundation
+
+#### Phase 0 Overview:
+**Goal:** Master the core SystemVerilog constructs required for UVM. It's crucial to understand OOP, copying/cloning, and assertions before diving deep into UVM components.
+
+**Topics:**
+1. OOP Basics (Classes, Objects, Inheritance, Polymorphism)
+2. Data Structures (Queues, Arrays)
+3. Copy vs. Clone (Shallow vs. Deep Copy)
+4. Verification Constructs (Assertions, Coverage)
+5. UVM Architecture Overview
+
+#### Roadmap for Phase 0:
+- [ ] Read concepts 02, 03, 04, 05
+- [ ] Complete `sv_oop.sv` practice
+- [ ] Complete `sv_copy_clone.sv` practice
+- [ ] Complete `sv_assertions.sv` practice
+- [ ] Complete Checkpoint 07
+
+---
