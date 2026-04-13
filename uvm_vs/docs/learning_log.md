@@ -230,3 +230,22 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+### Session 4: Phase 3 - Scoreboards and Architectural Concepts
+
+#### What I Learned Today:
+1. **Sequencer Architecture:**
+   - Deep dive into `m_sequencer` vs `p_sequencer`.
+   - Learned how a sequencer routes requests to drivers using arbitration like `UVM_SEQ_ARB_FIFO`.
+
+2. **Driver Implementation:**
+   - Understood the core `forever` loop mapping `get_next_item` and `item_done`.
+   - Learned about the non-blocking `try_next_item` and how responses return via `item_done(rsp)`.
+
+3. **Scoreboards & TLM:**
+   - Introduced `uvm_tlm_analysis_fifo` and `uvm_analysis_export` to capture and compare expected vs actual transactions out of order.
+
+#### Action Items:
+- [ ] Complete `axi_scoreboard.sv` (TODO 1-5).
+- [ ] Review Checkpoint 07 (Sequencers) and Checkpoint 08 (Drivers).
+- [ ] Investigate implementing strict priority arbitration.

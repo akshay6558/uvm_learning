@@ -38,21 +38,24 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_scoreboards/
+│   ├── README_PHASE3.md
+│   ├── axi_scoreboard.sv             # TODO 1-5
+│   └── axi_scoreboard_SOLUTIONS.sv
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 3 - Scoreboards and TLM Analysis
 
-**Goal:** Generate and send single AXI Write transaction
+**Goal:** Understand transaction receipt, expected queues, and analysis ports for scoreboards.
 
 **Tasks:**
-- [ ] Complete axi_seq_item.sv (TODO 1-2)
-- [ ] Complete axi_write_seq.sv (TODO 3-4)
-- [ ] Complete axi_driver.sv (TODO 5-8)
-- [ ] Answer Checkpoint Questions
+- [ ] Complete axi_scoreboard.sv (TODO 1-5)
+- [ ] Read concepts on Sequencer Architecture and Driver Implementation
+- [ ] Answer Checkpoint 07 and 08 Questions
 
 ## 📝 Learning Log
 
