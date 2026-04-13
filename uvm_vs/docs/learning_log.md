@@ -230,3 +230,33 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current
+
+### Session 4: Adding SystemVerilog Fundamentals (Phase 0) & UVM Components Deep Dive (Phase 3)
+
+#### What I Created Today:
+1. **Phase 0: SystemVerilog Fundamentals**
+   - Added learning materials for OOP (classes, inheritance, polymorphism)
+   - Added learning materials for Data Structures (queues, associative arrays, dynamic arrays)
+   - Created practice files and solutions for Deep/Shallow Copying.
+   - Added exercises on SystemVerilog Assertions (SVA) and Functional Coverage.
+   - Created `checkpoint_00.md` for assessing SV basics before diving into UVM.
+
+2. **Phase 3: UVM Components Deep Dive**
+   - Implemented `uvm_config_db` practice for passing configurations.
+   - Created structure for UVM Monitor and Agent, focusing on active vs. passive conditionally instantiating the driver/sequencer.
+   - Created practice on Sequencer macros, specifically contrasting `m_sequencer` and `p_sequencer` and the `uvm_declare_p_sequencer` macro.
+   - Designed `checkpoint_07.md` to evaluate understanding of config_db, monitor/agent communication via `uvm_analysis_port`, and custom sequencer properties.
+
+#### Visual Aids Added:
+- Incorporated Mermaid diagrams in the Markdown documentation:
+  - `00a_sv_oop_data_structs.md`: Class inheritance diagram.
+  - `05_uvm_config_db_monitor.md`: UVM Agent architecture diagram showing the monitor, sequencer, and driver connections.
+
+#### Next Steps:
+- Review the newly added SV fundamentals to solidify basic understanding.
+- Attempt the `config_db` and Agent/Monitor practice TODOs.
+- Explore how UVM Scoreboards fit into the analysis port ecosystem in future phases.
+
+---
