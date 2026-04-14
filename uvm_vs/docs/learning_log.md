@@ -1,5 +1,29 @@
 # Learning Log
 
+## Date: January 20, 2026
+
+### Session 4: SystemVerilog Foundations (Phase 0)
+
+#### Why Start Here?
+Before continuing with advanced UVM architecture, realized the need to solidify pure SystemVerilog foundations, as UVM is entirely built upon SV OOP concepts. Added a new "Phase 0" to structure this learning.
+
+#### What I Implemented:
+1.  **OOP Theory & Practice:** Created guides on classes, inheritance, and polymorphism (`docs/concepts/00_sv_oop_basics.md`). Wrote hands-on code for overriding virtual methods (`phase0_sv_foundations/sv_oop_practice.sv`).
+2.  **Data Structures:** Added notes on Queues, Dynamic Arrays, and Associative Arrays (`docs/concepts/00_sv_data_structures.md`), detailing when to use each (e.g., associative arrays for sparse memory).
+3.  **Copy vs. Clone:** Explained the crucial difference between shallow and deep copy (`docs/concepts/00_sv_copy_clone.md`) and implemented a custom `copy()` method manually in `sv_copy_clone_practice.sv`. This is the fundamental mechanism behind UVM's `clone()`.
+4.  **Assertions & Coverage:** Summarized the syntax and purpose of concurrent assertions and functional coverage (`docs/concepts/00_sv_assertions_coverage.md`).
+5.  **Checkpoint 00:** Created and answered knowledge check questions (`checkpoint_00.md`).
+
+#### Key Takeaways:
+- **Polymorphism rules:** Overriding a method *requires* the base method to be declared `virtual`, otherwise the handle type (not the object type) dictates which method runs.
+- **Assignment is not copying:** `obj_a = obj_b;` just copies a pointer. `obj_a = new obj_b;` is a shallow copy (internal handles remain shared). A deep copy requires custom implementation at every level of the object hierarchy.
+- **Visuals help:** Using Mermaid.js diagrams directly in markdown significantly helped visualize object memory and inheritance trees.
+
+#### Next Steps:
+- Continue to Phase 1 (Foundation) with a solid SV understanding.
+
+---
+
 ## Date: January 15, 2026
 
 ### Session 1: Understanding Sequence-Sequencer-Driver Flow

@@ -16,17 +16,28 @@ uvm_vs/
 ├── docs/
 │   ├── learning_log.md               # Daily progress tracking
 │   ├── concepts/
+│   │   ├── 00_sv_oop_basics.md
+│   │   ├── 00_sv_data_structures.md
+│   │   ├── 00_sv_copy_clone.md
+│   │   ├── 00_sv_assertions_coverage.md
 │   │   ├── 01_sequence_basics.md
 │   │   ├── 02_sequencer_architecture.md
 │   │   ├── 03_driver_implementation.md
 │   │   └── 04_response_handling.md
 │   └── checkpoints/
+│       ├── checkpoint_00.md          # Phase 0: SV Foundations
 │       ├── checkpoint_01.md          # Phase 1: Sequence Flow
 │       ├── checkpoint_02.md          # Phase 1: Randomization
 │       ├── checkpoint_03.md          # Phase 1: Response Handling
 │       ├── checkpoint_04.md          # Phase 2: Read & Mixed Sequences
 │       ├── checkpoint_05.md          # Phase 2: Slave Components
 │       └── checkpoint_06.md          # Phase 2: Virtual Sequences
+├── phase0_sv_foundations/
+│   ├── README_PHASE0.md
+│   ├── sv_oop_practice.sv
+│   ├── sv_oop_practice_SOLUTIONS.sv
+│   ├── sv_copy_clone_practice.sv
+│   └── sv_copy_clone_practice_SOLUTIONS.sv
 ├── phase1_foundation/
 │   ├── axi_seq_item.sv               # TODO 1-2
 │   ├── axi_write_seq.sv              # TODO 3-4
@@ -44,7 +55,17 @@ uvm_vs/
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 0 - SV Foundations
+
+**Goal:** Establish fundamental understanding of SystemVerilog OOP, data structures, object copying, assertions, and coverage before advancing to UVM components.
+
+**Tasks:**
+- [ ] Read concepts in `docs/concepts/00_*`
+- [ ] Complete `sv_oop_practice.sv`
+- [ ] Complete `sv_copy_clone_practice.sv`
+- [ ] Answer Checkpoint 00 questions
+
+## 🎯 Next Phase: Phase 1 - Foundation
 
 **Goal:** Generate and send single AXI Write transaction
 
