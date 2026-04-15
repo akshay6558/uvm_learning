@@ -1,5 +1,44 @@
 # Learning Log
 
+## Date: [Current Date]
+
+### Session 4: Back to Basics - SystemVerilog Foundations
+
+#### Overview
+Before diving deeper into UVM complexities, taking a step back to solidify core SystemVerilog concepts. Understanding these is crucial for writing efficient and robust verification environments.
+
+#### Topics Added:
+1. **Object-Oriented Programming (OOP):**
+   - Classes, Objects, Inheritance
+   - Polymorphism (Virtual methods, casting)
+2. **Data Structures:**
+   - Queues (FIFOs, Scoreboards)
+   - Dynamic Arrays (Variable payloads)
+   - Associative Arrays (Sparse memory modeling)
+3. **Copy vs Clone:**
+   - Shallow copy vs Deep copy (`copy()` vs `clone()`)
+4. **Assertions & Coverage (SVA & FCov):**
+   - Concurrent assertions (`|->` vs `|=>`)
+   - Covergroups, coverpoints, and bins
+
+#### Files Created in Phase 0:
+- ✅ `sv_oop_basics.sv` - Hands-on OOP practice
+- ✅ `sv_data_structures.sv` - Hands-on data structure practice
+- ✅ `sv_copy_clone.sv` - Implementing deep copy
+- ✅ `sv_assertions_coverage.sv` - SVA and Coverage basics
+- ✅ `02_sv_oop_and_data_structures.md` - Concept doc with diagrams
+- ✅ `03_sv_assertions_and_coverage.md` - Concept doc with diagrams
+- ✅ `04_config_db_mechanics.md` - UVM concept doc with diagrams
+- ✅ `05_m_vs_p_sequencer.md` - UVM concept doc with diagrams
+- ✅ `checkpoint_07.md` - SV foundation knowledge check
+
+#### Next Steps:
+- [ ] Complete TODOs in Phase 0 `*.sv` files.
+- [ ] Answer Checkpoint 07 questions.
+- [ ] Compare answers against `*_SOLUTIONS` files.
+
+---
+
 ## Date: January 15, 2026
 
 ### Session 1: Understanding Sequence-Sequencer-Driver Flow
