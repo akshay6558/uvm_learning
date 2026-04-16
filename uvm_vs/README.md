@@ -38,21 +38,27 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_sv_foundations/
+│   ├── README_PHASE3.md
+│   ├── sv_oop_practice.sv
+│   ├── sv_oop_practice_SOLUTIONS.sv
+│   ├── sv_assertions_coverage.sv
+│   └── sv_assertions_coverage_SOLUTIONS.sv
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 3 - SV Foundations
 
-**Goal:** Generate and send single AXI Write transaction
+**Goal:** Master the SystemVerilog fundamentals necessary for UVM testbench creation.
 
 **Tasks:**
-- [ ] Complete axi_seq_item.sv (TODO 1-2)
-- [ ] Complete axi_write_seq.sv (TODO 3-4)
-- [ ] Complete axi_driver.sv (TODO 5-8)
-- [ ] Answer Checkpoint Questions
+- [ ] Read concepts in `docs/concepts/02_sv_oop_basics.md` and `03_sv_data_structures_assertions.md`
+- [ ] Complete `sv_oop_practice.sv`
+- [ ] Complete `sv_assertions_coverage.sv`
+- [ ] Answer Checkpoint 07 Questions
 
 ## 📝 Learning Log
 
