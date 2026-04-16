@@ -230,3 +230,30 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current Date
+
+### Session 4: Starting Phase 3 - Scoreboards and Monitors
+
+#### Phase 3 Overview:
+**Goal:** Understand how to verify DUT behavior using scoreboards and monitors.
+
+**Topics:**
+1. What a scoreboard is (Predictor + Checker).
+2. What a monitor does.
+3. TLM Analysis Ports (`uvm_analysis_port` and `uvm_analysis_imp`).
+4. Handling multiple analysis ports in one component using macros.
+
+#### Files Created in Phase 3:
+- ✅ `phase3_scoreboards/README_PHASE3.md` - Phase overview
+- ✅ `docs/concepts/02_scoreboard_basics.md` - Scoreboard theory
+- ✅ `docs/checkpoints/checkpoint_07.md` - Scoreboard quiz
+- ✅ `phase3_scoreboards/axi_scoreboard.sv` - Practice file
+- ✅ `phase3_scoreboards/axi_scoreboard_SOLUTIONS.sv` - Solution file
+
+#### Action Items:
+- [ ] Complete `axi_scoreboard.sv` TODOs
+- [ ] Complete Checkpoint 7
+- [ ] Compare implementation with the provided solutions
+
+---
