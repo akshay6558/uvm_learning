@@ -230,3 +230,31 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current (AI Update)
+
+### Session 4: Back to Basics - Phase 0 SystemVerilog Foundation
+
+#### Why Phase 0?
+To ensure a rock-solid foundation, we've retroactively added a `phase0_sv_foundation` module. This covers the essential SystemVerilog concepts needed to truly understand what's happening under the hood in UVM.
+
+#### What Was Added Today:
+1. **Theory Documentation (with Mermaid Diagrams!):**
+   - OOP & Data Structures (Classes, Queues, Assoc Arrays)
+   - Copy & Clone methodologies (Crucial for transaction passing)
+   - Assertions & Coverage (The core of checking and tracking)
+   - config_db & Agent Architecture
+   - Sequencer Hierarchy (m_sequencer vs p_sequencer, Virtual Sequences)
+
+2. **Practice Modules:**
+   - `sv_oop_practice.sv` for hands-on OOP and data structure drills
+   - `sv_assertions_coverage.sv` for SVA and covergroup modeling
+
+3. **Checkpoints:**
+   - Added Checkpoints 07, 08, and 09 to validate knowledge on these core topics.
+
+#### Next Steps:
+- [ ] Read through concepts 02-06
+- [ ] Complete the `// TODO` items in the Phase 0 practice files
+- [ ] Validate answers using the `_SOLUTIONS` files
+- [ ] Complete checkpoints 07-09
