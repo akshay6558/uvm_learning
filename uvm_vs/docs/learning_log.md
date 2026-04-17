@@ -230,3 +230,32 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: January 21, 2026
+
+### Session 4: Starting Phase 3 - Monitors and Scoreboards
+
+#### Phase 3 Overview:
+**Goal:** Master the passive side of UVM agents by implementing a monitor and a scoreboard.
+
+**Topics:**
+1. Monitors vs Drivers
+2. UVM Analysis Ports and Broadcasts
+3. Scoreboards and Predictors
+4. Using TLM Analysis FIFOs for decoupling
+5. Evaluating and predicting independent transaction streams
+
+#### Files Created in Phase 3:
+- ✅ axi_monitor.sv - Active observation of the bus interface
+- ✅ axi_scoreboard.sv - Predictor and evaluator using FIFOs
+- ✅ docs/concepts/02_monitors_analysis_ports.md
+- ✅ docs/concepts/03_scoreboards_predictors.md
+- ✅ docs/checkpoints/checkpoint_07.md - Monitors
+- ✅ docs/checkpoints/checkpoint_08.md - Scoreboards
+
+#### Next Steps:
+- [ ] Complete TODO 1-4 in axi_monitor.sv
+- [ ] Complete TODO 5-8 in axi_scoreboard.sv
+- [ ] Answer checkpoints 07 and 08
+
+---
