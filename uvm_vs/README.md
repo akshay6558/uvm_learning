@@ -38,21 +38,23 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_scoreboards/
+│   ├── axi_env.sv                    # Connects monitors to scoreboard
+│   ├── axi_scoreboard.sv             # TODO 1-7
+│   └── README_PHASE3.md              # Phase 3 overview
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 3 - Scoreboards and Data Verification
 
-**Goal:** Generate and send single AXI Write transaction
+**Goal:** Master the implementation of UVM scoreboards to automatically verify data correctness in the testbench.
 
 **Tasks:**
-- [ ] Complete axi_seq_item.sv (TODO 1-2)
-- [ ] Complete axi_write_seq.sv (TODO 3-4)
-- [ ] Complete axi_driver.sv (TODO 5-8)
-- [ ] Answer Checkpoint Questions
+- [ ] Complete axi_scoreboard.sv (TODO 1-7)
+- [ ] Answer Checkpoint 7 Questions
 
 ## 📝 Learning Log
 
