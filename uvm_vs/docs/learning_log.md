@@ -1,5 +1,16 @@
 # Learning Log
 
+## Date: Current
+
+### Session: Phase 0 - SystemVerilog Basics Initialized
+Added foundational Phase 0 covering prerequisites before jumping into UVM.
+- **Topics included:** OOP, Data Structures, Copy/Clone, Assertions, and Coverage.
+- **Created Documentation:** `00_sv_oop_basics.md`, `00_sv_data_structures.md`, `00_sv_copy_clone.md`, `00_sv_assertions_coverage.md`.
+- **Created Checkpoint:** `checkpoint_00.md` with solutions.
+- **Created Practice Files:** Hands-on practice `.sv` files with `TODO`s in `uvm_vs/phase0_sv_basics`.
+
+---
+
 ## Date: January 15, 2026
 
 ### Session 1: Understanding Sequence-Sequencer-Driver Flow
