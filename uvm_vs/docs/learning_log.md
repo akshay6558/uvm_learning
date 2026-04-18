@@ -230,3 +230,32 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current
+
+### Session 4: Starting Phase 3 - Scoreboards and Data Verification
+
+#### Phase 3 Overview:
+**Goal:** Master the implementation of UVM scoreboards to automatically verify data correctness in the testbench.
+
+**Topics:**
+1. TLM (Transaction Level Modeling) Analysis Ports
+2. Scoreboard Architecture (Separating comparison logic from data gathering)
+3. Reference Models (Predicting expected behavior using associative arrays)
+4. Data Structures (Queues for managing out-of-order responses)
+
+#### Files Created in Phase 3:
+- ✅ README_PHASE3.md - Phase 3 Overview
+- ✅ axi_scoreboard.sv - Main scoreboard logic (TODOs to complete)
+- ✅ axi_scoreboard_SOLUTIONS.sv - Solutions for scoreboard logic
+- ✅ axi_env.sv - Connects monitors to scoreboard using TLM analysis ports
+- ✅ 05_scoreboard_basics.md - Theory documentation on scoreboards and TLM
+- ✅ checkpoint_07.md - Phase 3 Checkpoint
+- ✅ checkpoint_07_SOLUTIONS.md - Solutions for Phase 3 Checkpoint
+
+#### Next Steps:
+- [ ] Read Theory Doc: 05_scoreboard_basics.md
+- [ ] Complete TODOs in axi_scoreboard.sv
+- [ ] Answer Checkpoint 7 Questions
+
+---
