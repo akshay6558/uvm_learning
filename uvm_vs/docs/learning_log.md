@@ -230,3 +230,25 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current
+
+### Session 4: Starting Phase 3 - Scoreboards & Configuration
+
+#### Phase 3 Overview:
+**Goal:** Master Scoreboards, reference models, and uvm_config_db.
+
+**Topics:**
+1. Scoreboards and reference memory models
+2. uvm_analysis_imp and handling multiple ports
+3. Using uvm_config_db for passing virtual interfaces and configuration objects
+
+#### Files Created in Phase 3:
+- ✅ axi_scoreboard.sv
+- ✅ multi_agent_env.sv (updated with config_db)
+
+#### Phase 3 Completion Status:
+- [ ] Complete axi_scoreboard.sv (TODO 1-4)
+- [ ] Complete multi_agent_env.sv (TODO 5-6)
+- [ ] Answer checkpoint 07
+- [ ] Answer checkpoint 08
