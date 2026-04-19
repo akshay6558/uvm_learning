@@ -13,6 +13,7 @@ This directory contains my UVM learning materials focused on:
 ```
 uvm_vs/
 ├── README.md                          # This file
+├── phase0_sv_foundations/             # SystemVerilog Fundamentals
 ├── docs/
 │   ├── learning_log.md               # Daily progress tracking
 │   ├── concepts/
@@ -44,7 +45,18 @@ uvm_vs/
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 0 - SystemVerilog Foundations
+
+**Goal:** Master the SystemVerilog fundamentals necessary for UVM
+
+**Tasks:**
+- [ ] Complete `sv_oop_practice.sv`
+- [ ] Complete `sv_data_struct_practice.sv`
+- [ ] Complete `sv_copy_clone_practice.sv`
+- [ ] Complete `sv_assert_cov_practice.sv`
+- [ ] Answer Checkpoint 07 Questions
+
+## Next Phase: Phase 1 - Foundation
 
 **Goal:** Generate and send single AXI Write transaction
 
