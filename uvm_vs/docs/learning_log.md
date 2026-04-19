@@ -1,5 +1,29 @@
 # Learning Log
 
+## Date: Current
+
+### Session 4: Starting Phase 0 - SystemVerilog Foundations
+
+#### Phase 0 Overview:
+**Goal:** Master SystemVerilog core concepts necessary to learn UVM effectively.
+
+**Topics:**
+1. Object-Oriented Programming (OOP) in SV
+2. Data Structures (Queues, Arrays, Structs)
+3. Object Copying and Cloning (Deep vs Shallow)
+4. Assertions and Coverage Basics
+
+#### Files Created in Phase 0:
+- ✅ sv_oop_practice.sv
+- ✅ sv_data_struct_practice.sv
+- ✅ sv_copy_clone_practice.sv
+- ✅ sv_assert_cov_practice.sv
+
+#### Phase 0 Checkpoints Created:
+- ✅ [checkpoint_07.md](../checkpoints/checkpoint_07.md) - SystemVerilog Foundations
+
+---
+
 ## Date: January 15, 2026
 
 ### Session 1: Understanding Sequence-Sequencer-Driver Flow
