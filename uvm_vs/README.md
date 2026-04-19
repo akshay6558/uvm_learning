@@ -26,7 +26,9 @@ uvm_vs/
 │       ├── checkpoint_03.md          # Phase 1: Response Handling
 │       ├── checkpoint_04.md          # Phase 2: Read & Mixed Sequences
 │       ├── checkpoint_05.md          # Phase 2: Slave Components
-│       └── checkpoint_06.md          # Phase 2: Virtual Sequences
+│       ├── checkpoint_06.md          # Phase 2: Virtual Sequences
+│       ├── checkpoint_07.md          # Phase 3: Scoreboards
+│       └── checkpoint_08.md          # Phase 3: config_db
 ├── phase1_foundation/
 │   ├── axi_seq_item.sv               # TODO 1-2
 │   ├── axi_write_seq.sv              # TODO 3-4
@@ -38,21 +40,25 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_scoreboards/
+│   ├── axi_scoreboard.sv             # TODO 1-4
+│   └── multi_agent_env.sv            # TODO 5-6
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 3 - Scoreboards & Configuration
 
-**Goal:** Generate and send single AXI Write transaction
+**Goal:** Build a scoreboard and use uvm_config_db.
 
 **Tasks:**
-- [ ] Complete axi_seq_item.sv (TODO 1-2)
-- [ ] Complete axi_write_seq.sv (TODO 3-4)
-- [ ] Complete axi_driver.sv (TODO 5-8)
-- [ ] Answer Checkpoint Questions
+- [ ] Read `02_scoreboards.md`
+- [ ] Complete `axi_scoreboard.sv` (TODO 1-4)
+- [ ] Read `03_uvm_config_db.md`
+- [ ] Complete `multi_agent_env.sv` (TODO 5-6)
+- [ ] Answer Checkpoint 7 & 8 Questions
 
 ## 📝 Learning Log
 
