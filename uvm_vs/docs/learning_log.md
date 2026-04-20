@@ -230,3 +230,27 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current Session
+
+### Session 4: Adding SystemVerilog Foundations & UVM Architecture
+
+#### What Was Added Today:
+
+**Phase 0: SystemVerilog Foundations**
+- OOP Basics (Polymorphism, Inheritance)
+- Data Structures (Queues, Associative Arrays)
+- Copy vs Clone (Shallow vs Deep Copy)
+- Assertions (Immediate/Concurrent) & Coverage
+- Checkpoint 07 added.
+
+**Phase 3: UVM Architecture Fundamentals**
+- Configuration Database (`uvm_config_db`)
+- Component Architecture & Phases (build_phase, run_phase, objections)
+- Sequencer Handles (`m_sequencer` vs `p_sequencer` macros)
+- Checkpoint 08 added.
+
+#### Next Steps:
+- Complete hands-on practice files for Phase 0.
+- Complete hands-on practice files for Phase 3.
+- Answer Checkpoint 07 and 08 to verify understanding.

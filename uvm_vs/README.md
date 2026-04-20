@@ -62,3 +62,14 @@ Track your progress in `docs/learning_log.md`
 
 - UVM Cookbook: 6_UVM_Cookbook.pdf
 - Mentor: GitHub Copilot (Claude Sonnet 4.5)
+
+## 🎯 Current Phase: Phase 0 & Phase 3
+
+**Goal:** Master SV Foundations and UVM Architecture
+
+**Tasks:**
+- [ ] Complete sv_oop.sv, sv_copy_clone.sv, sv_assertions_coverage.sv (Phase 0)
+- [ ] Complete uvm_config_db_practice.sv, uvm_m_p_sequencer.sv (Phase 3)
+- [ ] Answer Checkpoint 07 and Checkpoint 08 Questions
+
+**Note:** Phase 0 (`phase0_systemverilog/`) and Phase 3 (`phase3_uvm_architecture/`) have been added to the project structure.
