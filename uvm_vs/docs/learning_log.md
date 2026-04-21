@@ -230,3 +230,29 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+---
+
+## Date: January 20, 2026
+
+### Session 4: Starting Phase 3 - TLM, Scoreboards, and Coverage
+
+#### Phase 3 Overview:
+**Goal:** Master TLM analysis ports, scoreboards, and functional coverage
+
+**Topics:**
+1. Transaction Level Modeling (TLM)
+2. `uvm_analysis_port` in monitors
+3. `uvm_tlm_analysis_fifo` in scoreboards
+4. Reliable comparison logic
+5. `uvm_subscriber` and covergroups
+
+#### Files Created in Phase 3:
+- ✅ axi_monitor.sv - Monitor with analysis port
+- ✅ axi_scoreboard.sv - Scoreboard with FIFOs and comparison
+- ✅ axi_coverage.sv - Coverage collector
+
+#### Action Items:
+- [ ] Complete TODO 1: axi_monitor.sv
+- [ ] Complete TODO 2: axi_scoreboard.sv
+- [ ] Complete TODO 3: axi_coverage.sv
