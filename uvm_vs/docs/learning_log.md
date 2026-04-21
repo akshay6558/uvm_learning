@@ -230,3 +230,16 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current
+### Phase 0 Setup: SystemVerilog Foundations
+#### Overview:
+Before diving into UVM, it was necessary to formalize the foundational concepts of SystemVerilog. Added `phase0_sv_foundations` directory.
+#### Added Concepts:
+1. OOP, Classes, Handles, Polymorphism (`00a_sv_oop_basics.md`)
+2. Deep vs Shallow Copy, Data Structures (`00b_sv_copy_clone_data_structs.md`)
+3. Assertions and Functional Coverage (`00c_sv_assertions_coverage.md`)
+#### Next Steps:
+- Review the presentation slides `sv_presentation_slides.md`.
+- Complete the TODOs in the SV practice files.
+- Complete Checkpoint 00.
