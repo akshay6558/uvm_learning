@@ -230,3 +230,29 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: January 20, 2026
+
+### Session 4: Starting Phase 3 - Scoreboards & TLM
+
+#### Phase 3 Overview:
+**Goal:** Master end-to-end transaction checking using analysis ports and scoreboards.
+
+**Topics:**
+1. TLM Analysis Ports (`uvm_analysis_port`)
+2. TLM Analysis Exports (`uvm_analysis_imp`)
+3. Multi-Imp Scoreboards (`uvm_analysis_imp_decl`)
+4. TLM FIFOs (`uvm_tlm_analysis_fifo`)
+
+#### Files Created in Phase 3:
+- ✅ `docs/concepts/02_scoreboards_analysis_ports.md` - Theory and Architecture Diagram
+- ✅ `phase3_scoreboards/axi_scoreboard.sv` - Practice file
+- ✅ `phase3_scoreboards/axi_monitor.sv` - Practice file
+- ✅ `docs/checkpoints/checkpoint_07.md` - Assessment
+
+#### Action Items:
+- [ ] Implement analysis port broadcasting in `axi_monitor.sv`
+- [ ] Build multi-imp scoreboard in `axi_scoreboard.sv`
+- [ ] Answer questions in `checkpoint_07.md`
+
+---
