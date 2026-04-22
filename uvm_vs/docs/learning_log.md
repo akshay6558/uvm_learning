@@ -230,3 +230,21 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: January 20, 2026
+
+### Session 4: Expanding the Curriculum (Phase 0 & Phase 3)
+
+#### What I Learned Today:
+1. **Pre-requisite SV knowledge:** Realized the jump to sequences was too fast. Built out Phase 0 to cover SV foundations like OOP, Data Structures, Copy/Clone, and Assertions/Coverage.
+2. **UVM Architecture Components:** Expanded Phase 3 to formalize understanding of `uvm_config_db`, passive vs active agents, analysis ports in monitors, and the crucial difference between `m_sequencer` and `p_sequencer`.
+3. **Visual Learning:** Integrated Mermaid.js diagrams into the concept markdown files to help visualize memory maps, transaction flows, and class inheritances.
+
+#### Phase 0 & Phase 3 Checkpoints Created:
+- ✅ [checkpoint_07.md](../checkpoints/checkpoint_07.md) - SystemVerilog Foundations
+- ✅ [checkpoint_08.md](../checkpoints/checkpoint_08.md) - UVM Components
+
+#### Action Items:
+- [ ] Practice the SV OOP and Data structure TODOs
+- [ ] Implement the `uvm_config_db` in the testbench
+- [ ] Connect the analysis port of the new `axi_monitor` to a scoreboard
