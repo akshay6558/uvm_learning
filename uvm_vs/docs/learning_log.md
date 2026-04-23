@@ -230,3 +230,31 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: January 21, 2026
+
+### Session 4: Starting Phase 3 - Monitors and Scoreboards
+
+#### Phase 3 Overview:
+**Goal:** Understand the passive components of a UVM environment and implement verification checks.
+
+**Topics:**
+1. Monitor Roles and responsibilities (passive observation)
+2. Implementing AXI Monitors
+3. Scoreboard Architecture (Predict vs. Compare)
+4. Implementing AXI Scoreboards with associative arrays
+5. Using `uvm_analysis_port` and `uvm_analysis_imp`
+
+#### Files Created in Phase 3:
+- ✅ axi_monitor.sv - Practice file for AXI observation
+- ✅ axi_scoreboard.sv - Practice file for Memory modeling and checking
+
+#### Key Concepts to Master:
+1. Passive vs Active (Monitor vs Driver)
+2. Using Analysis Ports for broadcasting without blocking
+3. TLM Ports and Exports
+4. Using an Associative Array for sparse memory modeling in a Scoreboard
+
+#### Phase 3 Checkpoints to complete:
+- [ ] checkpoint_07.md - Monitor Implementation
+- [ ] checkpoint_08.md - Scoreboard Implementation
