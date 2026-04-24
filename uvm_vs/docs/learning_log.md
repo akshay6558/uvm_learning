@@ -230,3 +230,27 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current
+
+### Session 4: Starting Phase 3 - Monitors and Scoreboards
+
+#### Phase 3 Overview:
+**Goal:** Master passive monitoring and data checking using scoreboards.
+
+**Topics:**
+1. Passive components (uvm_monitor)
+2. The Publish-Subscribe pattern using `uvm_analysis_port`
+3. Data verification (uvm_scoreboard)
+4. Inter-component buffering using `uvm_tlm_analysis_fifo`
+
+#### Files Created in Phase 3:
+- ✅ axi_monitor.sv - Passive observer for AXI interface
+- ✅ axi_scoreboard.sv - Predictor/Comparator for data checking
+
+#### Next Steps:
+- [ ] Complete TODO 1-4 in `axi_monitor.sv`
+- [ ] Complete TODO 5-8 in `axi_scoreboard.sv`
+- [ ] Answer Checkpoints 7 and 8
+
+---
