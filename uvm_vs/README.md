@@ -19,14 +19,18 @@ uvm_vs/
 │   │   ├── 01_sequence_basics.md
 │   │   ├── 02_sequencer_architecture.md
 │   │   ├── 03_driver_implementation.md
-│   │   └── 04_response_handling.md
+│   │   ├── 04_response_handling.md
+│   │   ├── 05_monitors_and_analysis_ports.md
+│   │   └── 06_scoreboards_and_fifos.md
 │   └── checkpoints/
 │       ├── checkpoint_01.md          # Phase 1: Sequence Flow
 │       ├── checkpoint_02.md          # Phase 1: Randomization
 │       ├── checkpoint_03.md          # Phase 1: Response Handling
 │       ├── checkpoint_04.md          # Phase 2: Read & Mixed Sequences
 │       ├── checkpoint_05.md          # Phase 2: Slave Components
-│       └── checkpoint_06.md          # Phase 2: Virtual Sequences
+│       ├── checkpoint_06.md          # Phase 2: Virtual Sequences
+│       ├── checkpoint_07.md          # Phase 3: Monitors
+│       └── checkpoint_08.md          # Phase 3: Scoreboards
 ├── phase1_foundation/
 │   ├── axi_seq_item.sv               # TODO 1-2
 │   ├── axi_write_seq.sv              # TODO 3-4
@@ -38,21 +42,24 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_scoreboards/
+│   ├── README_PHASE3.md
+│   ├── axi_monitor.sv                # TODO 1-4
+│   └── axi_scoreboard.sv             # TODO 5-8
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 3 - Monitors and Scoreboards
 
-**Goal:** Generate and send single AXI Write transaction
+**Goal:** Observe interface traffic passively and verify data correctness
 
 **Tasks:**
-- [ ] Complete axi_seq_item.sv (TODO 1-2)
-- [ ] Complete axi_write_seq.sv (TODO 3-4)
-- [ ] Complete axi_driver.sv (TODO 5-8)
-- [ ] Answer Checkpoint Questions
+- [ ] Complete axi_monitor.sv (TODO 1-4)
+- [ ] Complete axi_scoreboard.sv (TODO 5-8)
+- [ ] Answer Checkpoints 7 and 8
 
 ## 📝 Learning Log
 
