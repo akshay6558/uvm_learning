@@ -230,3 +230,23 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: [Current Date]
+
+### Session 4: Expanding the Learning Curriculum
+
+#### What I Completed Today:
+- ✅ Created **Phase 0 (SystemVerilog Foundation)** to bridge the gap before UVM. Covered OOP basics, Data Structures, Copy vs Clone, and Assertions/Coverage.
+- ✅ Created **Phase 3 (UVM Architecture)** to deep dive into UVM hierarchy, active/passive agents, config_db, and p_sequencer macro.
+- ✅ Added visual learning tools: Presentations with Mermaid.js flowcharts and sequence diagrams.
+- ✅ Created interactive practice files and checkpoints for Phase 0 and Phase 3.
+
+#### Key Conceptual Additions:
+1. **Deep vs Shallow Copy:** Essential for Scoreboard stability.
+2. **Polymorphism:** The magic behind UVM overrides and `virtual` methods.
+3. **uvm_config_db:** Passing virtual interfaces without hardcoded hierarchical paths.
+4. **m_sequencer vs p_sequencer:** Understanding the difference between generic and typed sequencer handles.
+
+#### Next Steps:
+- [ ] Complete the new practice exercises in Phase 0 and Phase 3.
+- [ ] Answer the new Checkpoints 07-10.
