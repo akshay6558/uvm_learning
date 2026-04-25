@@ -230,3 +230,31 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: January 20, 2026
+
+### Session 4: Starting Phase 3 - Scoreboards and Analysis Ports
+
+#### Phase 3 Overview:
+**Goal:** Master non-blocking transaction broadcasting and automated checking.
+
+**Topics:**
+1. Analysis Ports (`uvm_analysis_port`) vs standard blocking ports
+2. Broadcasting to multiple listeners (Scoreboards, Coverage)
+3. Handling multiple incoming streams in one component (`uvm_analysis_imp_decl`)
+4. Data cloning for queue storage
+5. Automated expected vs actual comparison
+
+#### Files Created in Phase 3:
+- ✅ axi_scoreboard.sv (with TODOs for imp macros and check logic)
+- ✅ axi_scoreboard_SOLUTIONS.sv
+- ✅ axi_monitor_integration.sv (with TODOs for broadcasting)
+- ✅ axi_monitor_integration_SOLUTIONS.sv
+- ✅ 05_scoreboards_analysis.md (Theory document)
+- ✅ checkpoint_07.md (and solutions)
+
+#### Next Steps:
+- [ ] Read concepts/05_scoreboards_analysis.md
+- [ ] Complete TODOs in axi_monitor_integration.sv
+- [ ] Complete TODOs in axi_scoreboard.sv
+- [ ] Answer Checkpoint 7 questions

@@ -19,14 +19,16 @@ uvm_vs/
 │   │   ├── 01_sequence_basics.md
 │   │   ├── 02_sequencer_architecture.md
 │   │   ├── 03_driver_implementation.md
-│   │   └── 04_response_handling.md
+│   │   ├── 04_response_handling.md
+│   │   └── 05_scoreboards_analysis.md
 │   └── checkpoints/
 │       ├── checkpoint_01.md          # Phase 1: Sequence Flow
 │       ├── checkpoint_02.md          # Phase 1: Randomization
 │       ├── checkpoint_03.md          # Phase 1: Response Handling
 │       ├── checkpoint_04.md          # Phase 2: Read & Mixed Sequences
 │       ├── checkpoint_05.md          # Phase 2: Slave Components
-│       └── checkpoint_06.md          # Phase 2: Virtual Sequences
+│       ├── checkpoint_06.md          # Phase 2: Virtual Sequences
+│       └── checkpoint_07.md          # Phase 3: Scoreboards & Analysis Ports
 ├── phase1_foundation/
 │   ├── axi_seq_item.sv               # TODO 1-2
 │   ├── axi_write_seq.sv              # TODO 3-4
@@ -38,21 +40,24 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_scoreboards/
+│   ├── axi_monitor_integration.sv
+│   └── axi_scoreboard.sv
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 3 - Scoreboards and Analysis Ports
 
-**Goal:** Generate and send single AXI Write transaction
+**Goal:** Master non-blocking transaction broadcasting and automated checking.
 
 **Tasks:**
-- [ ] Complete axi_seq_item.sv (TODO 1-2)
-- [ ] Complete axi_write_seq.sv (TODO 3-4)
-- [ ] Complete axi_driver.sv (TODO 5-8)
-- [ ] Answer Checkpoint Questions
+- [ ] Read concepts/05_scoreboards_analysis.md
+- [ ] Complete TODOs in axi_monitor_integration.sv
+- [ ] Complete TODOs in axi_scoreboard.sv
+- [ ] Answer Checkpoint 7 questions
 
 ## 📝 Learning Log
 
