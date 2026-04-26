@@ -230,3 +230,30 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+### Session 4: Starting Phase 3 - Analysis Ports & Scoreboards
+
+#### Phase 3 Overview:
+**Goal:** Master the Observer Pattern and data checking in UVM.
+
+**Topics:**
+1. Analysis Ports and the Observer Pattern
+2. Monitors (passive components)
+3. Scoreboards and Golden Models
+4. In-order vs Out-of-order checking
+5. `uvm_analysis_imp_decl` macros for multiple inputs
+
+#### Files Created in Phase 3:
+- ✅ `axi_monitor.sv` - Passive monitor with analysis port
+- ✅ `axi_scoreboard.sv` - Scoreboard with associative array memory model
+- ✅ `05_analysis_ports.md` - Concept guide for analysis ports
+- ✅ `06_scoreboards.md` - Concept guide for scoreboards
+
+#### Phase 3 Checkpoints Created:
+- ✅ `checkpoint_07.md` - Analysis Ports & Monitors
+- ✅ `checkpoint_08.md` - Scoreboards
+
+#### Next Steps:
+- [ ] Complete TODO 1-4 in `axi_monitor.sv`
+- [ ] Complete TODO 5-8 in `axi_scoreboard.sv`
+- [ ] Answer Checkpoint 7 and 8 questions
