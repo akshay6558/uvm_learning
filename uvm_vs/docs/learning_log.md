@@ -230,3 +230,40 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current Session
+
+### Session 4: Starting Phase 0 - SystemVerilog Foundations
+
+#### Phase 0 Overview:
+**Goal:** Master the fundamental SystemVerilog concepts required for UVM.
+
+**Topics:**
+1. Object-Oriented Programming (Classes, Inheritance, Polymorphism)
+2. Data Structures (Queues, Dynamic Arrays, Associative Arrays)
+3. Copying and Cloning (Shallow vs Deep Copy, Clone method)
+*(Assertions and Coverages pending resources)*
+
+#### Files Created in Phase 0:
+- ✅ `README_PHASE0.md` - Phase overview and instructions
+- ✅ `02_sv_oop_data_structures.md` - Concepts document
+- ✅ `03_sv_copy_clone.md` - Concepts document
+- ✅ `checkpoint_07.md` - Quiz on SV basics
+- ✅ `checkpoint_07_SOLUTIONS.md` - Quiz solutions
+- ✅ `sv_oop_practice.sv` - Hands-on practice file with TODOs
+- ✅ `sv_oop_practice_SOLUTIONS.sv` - Solutions for practice file
+
+#### Key Concepts to Master:
+
+**1. Copy vs Clone:**
+- Shallow copy (`new rhs`): Copies values, but nested objects share handles.
+- Deep copy: Recursively copies nested objects (often via custom `copy()` method).
+- Clone: Allocates and deep copies polymorphically (often returning base class handle).
+
+**2. Polymorphism:**
+- Base class handle pointing to derived class object.
+- `virtual` methods enable calling the derived class's implementation.
+
+**3. Data Structures for Verification:**
+- Queues (`[$]`): Ideal for FIFOs and scoreboards.
+- Associative Arrays (`[type]`): Ideal for sparse memories (e.g., indexed by address).
