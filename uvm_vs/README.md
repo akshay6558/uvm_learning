@@ -19,14 +19,24 @@ uvm_vs/
 │   │   ├── 01_sequence_basics.md
 │   │   ├── 02_sequencer_architecture.md
 │   │   ├── 03_driver_implementation.md
-│   │   └── 04_response_handling.md
+│   │   ├── 04_response_handling.md
+│   │   ├── 05_sv_oops.md                 # OOP Basics
+│   │   ├── 06_sv_data_structures.md      # SystemVerilog data structures
+│   │   ├── 07_sv_assertions_coverage.md  # Assertions and Coverage
+│   │   └── 08_uvm_components_overview.md # Core UVM concepts
 │   └── checkpoints/
 │       ├── checkpoint_01.md          # Phase 1: Sequence Flow
 │       ├── checkpoint_02.md          # Phase 1: Randomization
 │       ├── checkpoint_03.md          # Phase 1: Response Handling
 │       ├── checkpoint_04.md          # Phase 2: Read & Mixed Sequences
 │       ├── checkpoint_05.md          # Phase 2: Slave Components
-│       └── checkpoint_06.md          # Phase 2: Virtual Sequences
+│       ├── checkpoint_06.md          # Phase 2: Virtual Sequences
+│       └── checkpoint_07.md          # Phase 0: SV Foundation & UVM Basics
+├── phase0_sv_foundation/
+│   ├── README_PHASE0.md              # Phase 0 objectives
+│   ├── sv_oops.sv                    # OOP practice
+│   ├── sv_data_structures.sv         # Data structures practice
+│   └── sv_assertions.sv              # Assertions practice
 ├── phase1_foundation/
 │   ├── axi_seq_item.sv               # TODO 1-2
 │   ├── axi_write_seq.sv              # TODO 3-4

@@ -230,3 +230,28 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current Date
+
+### Session 4: Adding SystemVerilog Foundation (Phase 0)
+
+#### What I Created Today:
+- Added foundational phase for SystemVerilog basics before deep-diving into UVM.
+- Created practice and solution files for OOP, Data Structures, and Assertions/Coverage.
+- Wrote theory documentation using Mermaid.js flowcharts and diagrams.
+
+#### Files Added:
+- `sv_oops.sv`
+- `sv_data_structures.sv`
+- `sv_assertions.sv`
+- `05_sv_oops.md`
+- `06_sv_data_structures.md`
+- `07_sv_assertions_coverage.md`
+- `08_uvm_components_overview.md`
+- `checkpoint_07.md`
+
+#### Key Focus Areas:
+- Shallow vs. Deep Copy vs. Clone.
+- Using queues and associative arrays effectively.
+- Concurrent SVA properties with overlapping and non-overlapping implications.
+- The fundamental distinction between Active and Passive Agents, and `m_sequencer` vs `p_sequencer`.
