@@ -26,7 +26,9 @@ uvm_vs/
 │       ├── checkpoint_03.md          # Phase 1: Response Handling
 │       ├── checkpoint_04.md          # Phase 2: Read & Mixed Sequences
 │       ├── checkpoint_05.md          # Phase 2: Slave Components
-│       └── checkpoint_06.md          # Phase 2: Virtual Sequences
+│       ├── checkpoint_06.md          # Phase 2: Virtual Sequences
+│       ├── checkpoint_07.md          # Phase 3: Monitors
+│       └── checkpoint_08.md          # Phase 3: Scoreboards
 ├── phase1_foundation/
 │   ├── axi_seq_item.sv               # TODO 1-2
 │   ├── axi_write_seq.sv              # TODO 3-4
@@ -38,6 +40,9 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_scoreboards/
+│   ├── axi_monitor.sv                # TODO 1-4
+│   └── axi_scoreboard.sv             # TODO 5-8
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
