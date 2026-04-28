@@ -230,3 +230,29 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: January 21, 2026
+
+### Session 4: Starting Phase 3 - Monitors & Scoreboards
+
+#### Phase 3 Overview:
+**Goal:** Master passive observation and verification using Monitors and Scoreboards.
+
+**Topics:**
+1. Passive components (Monitors) and why they shouldn't drive signals.
+2. Signal sampling and re-constructing transaction objects.
+3. Analysis ports for broadcasting.
+4. Scoreboard architecture (Predictor + Comparator).
+5. Using `uvm_tlm_analysis_fifo` to handle asynchronous transaction arrivals.
+
+#### Files Created in Phase 3:
+- ✅ axi_monitor.sv - Passive observer and transaction broadcaster.
+- ✅ axi_scoreboard.sv - Predicts expected behavior and checks correctness.
+- ✅ 05_monitors_and_analysis_ports.md - Theory documentation on monitors.
+- ✅ 06_scoreboards.md - Theory documentation on scoreboards.
+
+#### Next Steps:
+- [ ] Complete TODO 1-4 in axi_monitor.sv
+- [ ] Complete TODO 5-8 in axi_scoreboard.sv
+- [ ] Answer Checkpoint 7 questions (Monitors)
+- [ ] Answer Checkpoint 8 questions (Scoreboards)
