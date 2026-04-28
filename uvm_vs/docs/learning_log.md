@@ -230,3 +230,15 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Phase 0 Setup
+
+### Setting up the SV Foundation
+- Created `phase0_sv_foundation` to cover SystemVerilog fundamentals.
+- Added comprehensive documentation and Mermaid visual aids for:
+  - OOP (Polymorphism, Encapsulation, Inheritance)
+  - Data Structures (Queues, Dynamic/Associative Arrays)
+  - Memory Management (Shallow vs Deep Copying)
+  - Verification constructs (SVA and Functional Coverage)
+- Created hands-on practice `.sv` files with TODOs and full solutions.
+- Created Checkpoint 07 for knowledge testing.
