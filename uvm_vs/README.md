@@ -62,3 +62,16 @@ Track your progress in `docs/learning_log.md`
 
 - UVM Cookbook: 6_UVM_Cookbook.pdf
 - Mentor: GitHub Copilot (Claude Sonnet 4.5)
+
+## 🎯 Phase 0: SystemVerilog Foundation
+
+Before diving into UVM, it is essential to understand the SystemVerilog fundamentals.
+**Goal:** Master SV basics for verification.
+
+**Tasks:**
+- [ ] Understand OOP Basics (`docs/concepts/02_sv_oop_basics.md`)
+- [ ] Understand Data Structures (`docs/concepts/03_sv_data_structures.md`)
+- [ ] Understand Shallow vs Deep Copy (`docs/concepts/04_sv_copy_clone.md`)
+- [ ] Understand Assertions & Coverage (`docs/concepts/05_sv_assertions_coverage.md`)
+- [ ] Complete practice files in `phase0_sv_foundation/`
+- [ ] Answer Checkpoint 07
