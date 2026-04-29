@@ -62,3 +62,12 @@ Track your progress in `docs/learning_log.md`
 
 - UVM Cookbook: 6_UVM_Cookbook.pdf
 - Mentor: GitHub Copilot (Claude Sonnet 4.5)
+
+## 🎯 Phase 3 - Scoreboards & Monitors
+
+**Goal:** Understand passive observation and data verification
+
+**Tasks:**
+- [ ] Complete axi_monitor.sv (TODO 1-4)
+- [ ] Complete axi_scoreboard.sv (TODO 5-8)
+- [ ] Answer Checkpoint Questions (Checkpoint 7)

@@ -230,3 +230,28 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: [Current Date]
+
+### Session 4: Starting Phase 3 - Scoreboards, Monitors, and TLM Ports
+
+#### Phase 3 Overview:
+**Goal:** Master passive observation, transaction broadcast via TLM, and verification using Scoreboards.
+
+**Topics:**
+1. Monitors vs Drivers
+2. Transaction Level Modeling (TLM) using `uvm_analysis_port`
+3. Scoreboards for predicting and checking data integrity
+4. Using `\`uvm_analysis_imp_decl` for handling multiple input ports
+
+#### Files Created in Phase 3:
+- ✅ axi_monitor.sv - Passive observer of the AXI bus
+- ✅ axi_scoreboard.sv - Predictor and evaluator for AXI transactions
+
+#### Phase 3 Checkpoints Created:
+- ✅ [checkpoint_07.md](../checkpoints/checkpoint_07.md) - Monitors and Scoreboards
+
+#### Phase 3 Tasks:
+- [ ] Complete TODO 1-4 in axi_monitor.sv
+- [ ] Complete TODO 5-8 in axi_scoreboard.sv
+- [ ] Complete Checkpoint 7 questions
