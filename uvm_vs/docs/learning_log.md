@@ -230,3 +230,33 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+---
+
+## Date: [Current Date]
+
+### Session: Phase 0 Preparation (SystemVerilog Foundations)
+
+#### Phase 0 Overview:
+**Goal:** Build a rock-solid foundation in SystemVerilog before starting UVM.
+
+**Topics Added:**
+1. Object-Oriented Programming (Classes, inheritance, polymorphism)
+2. Data Structures (Queues, dynamic arrays, associative arrays)
+3. Object Copying (Shallow copy, deep copy, clone pattern)
+4. Assertions (Immediate and concurrent)
+5. Functional Coverage (Covergroups, coverpoints, cross coverage)
+
+#### Files Created:
+- ✅ sv_oop.sv & solutions
+- ✅ sv_data_structures.sv & solutions
+- ✅ sv_copy_clone.sv & solutions
+- ✅ sv_assertions.sv & solutions
+- ✅ sv_coverage.sv & solutions
+- ✅ Concept docs for all topics
+- ✅ Phase 0 Checkpoint
+
+#### Next Steps:
+- [ ] Complete the Phase 0 SV practice files
+- [ ] Complete the Phase 0 Checkpoint questions
+- [ ] Review solutions and prepare for UVM Phase 1
