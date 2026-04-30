@@ -230,3 +230,32 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+---
+
+## Date: January 20, 2026
+
+### Session 4: Starting Phase 3 - Scoreboards and Coverage
+
+#### Phase 3 Overview:
+**Goal:** Master UVM scoreboards, subscribers, and TLM analysis communication
+
+**Topics:**
+1. TLM Analysis Ports (Broadcast model)
+2. `uvm_scoreboard` implementation
+3. `uvm_subscriber` and coverage collection
+4. Component connection in Environment
+
+#### Files Created in Phase 3:
+- ✅ axi_scoreboard.sv
+- ✅ axi_subscriber.sv
+- ✅ axi_env_phase3.sv
+- ✅ 02_scoreboard_basics.md
+- ✅ 03_analysis_ports.md
+- ✅ checkpoint_07.md
+
+#### Action Items:
+- [ ] Read new concept documentation
+- [ ] Complete TODOs in scoreboard implementation
+- [ ] Complete TODOs in subscriber implementation
+- [ ] Answer Checkpoint 7
