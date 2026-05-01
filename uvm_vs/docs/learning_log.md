@@ -230,3 +230,19 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+---
+
+## Date: [Current Date]
+
+### Session 4: Starting Phase 3 - Scoreboards
+
+#### Phase 3 Overview:
+**Goal:** Implement TLM analysis ports and memory modeling for data checking
+
+**Files Created in Phase 3:**
+- `axi_scoreboard.sv` - The scoreboard implementation
+
+**Next Steps:**
+- Complete TODO 1-4 in `axi_scoreboard.sv`
+- Answer checkpoint 7
