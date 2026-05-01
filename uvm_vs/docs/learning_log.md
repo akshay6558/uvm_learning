@@ -230,3 +230,18 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current
+
+### Session 4: Starting Phase 0 - SystemVerilog Foundation
+
+#### What I Did Today:
+- Created the foundational SystemVerilog Phase 0 directory and practice files.
+- Added practice and solution files for OOP, Data Structures, Copy/Clone, Assertions, and Coverage.
+- Created `docs/concepts` documentation for these topics to supplement the practice exercises.
+- Created `checkpoint_00_sv` to test mastery of these basic constructs before continuing with UVM.
+- Expanded the main UVM concepts with visualizations for Sequencers, Drivers, Config DB, and Monitors/Agents to aid in future understanding.
+- Updated main `README.md` file to reflect Phase 0 and next tasks.
+
+#### Next Steps:
+- Complete `phase0_system_verilog` TODO files and checkpoint.
