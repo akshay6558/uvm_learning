@@ -62,3 +62,8 @@ Track your progress in `docs/learning_log.md`
 
 - UVM Cookbook: 6_UVM_Cookbook.pdf
 - Mentor: GitHub Copilot (Claude Sonnet 4.5)
+
+## Phase 3 - Monitors and Scoreboards (Upcoming)
+- `phase3_scoreboards/axi_monitor.sv`
+- `phase3_scoreboards/axi_scoreboard.sv`
+- Checkpoints 07 & 08 (Monitors, Analysis Ports, FIFOs)
