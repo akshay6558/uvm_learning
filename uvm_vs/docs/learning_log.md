@@ -230,3 +230,32 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: February 20, 2026
+
+### Session 4: Expanding Learning Foundation (Phase 0 & Phase 3)
+
+#### What I Planned Today:
+Realizing the jump into UVM sequences might be steep without solid grounding, I initiated **Phase 0: SystemVerilog Fundamentals** and structured **Phase 3: UVM Architecture & Configuration** to prepare for full testbench integration.
+
+#### Files Created in Phase 0 (SystemVerilog):
+- `oop_basics.sv` - Refreshing classes, inheritance, and polymorphism.
+- `data_structures.sv` - Arrays (dynamic, associative) and queues.
+- `copy_clone.sv` - Mastering deep vs shallow copy to avoid handle-sharing bugs.
+- `assertions_coverage.sv` - SVA syntax and Covergroup implementations.
+- Included comprehensive Mermaid.js flowcharts in `docs/concepts/00_systemverilog_fundamentals.md`.
+
+#### Files Created in Phase 3 (UVM Architecture):
+- `config_db_practice.sv` - Implementing `uvm_config_db` set/get methodology.
+- `monitor_agent_practice.sv` - Distinguishing Active/Passive agents and using `uvm_analysis_port`.
+- `sequencer_macros.sv` - Learning `m_sequencer` generic vs `p_sequencer` casted accesses.
+- Architectural memory maps and diagrams added to `docs/concepts/05_uvm_architecture_config_db.md`.
+
+#### Key Takeaways:
+1. **The Importance of deep copying:** UVM relies heavily on `clone()`. If shallow copying is used by mistake, downstream components can corrupt the original object's data.
+2. **`uvm_config_db` hierarchy:** String matching across hierarchy is powerful but easy to misspell. Always use wildcard paths like `"*env*"` cautiously.
+3. **Sequencer typing:** A sequence operates blindly on `m_sequencer` until explicitly bound to its specific running environment via `uvm_declare_p_sequencer`.
+
+#### Next Steps:
+- Review the new practice `.sv` files and check against the `_SOLUTIONS`.
+- Proceed with connecting Phase 2 multi-agents to Phase 3 configurations.
