@@ -230,3 +230,29 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current Session
+
+### Session 4: Starting Phase 3 - Monitors and Scoreboards
+
+#### Phase 3 Overview:
+**Goal:** Understand how to passively observe traffic and verify data correctness
+
+**Topics:**
+1. Passive monitoring vs Active driving
+2. Analysis ports and broadcasting
+3. Scoreboard implementation for data checking
+4. Integrating components in the environment
+
+#### Files Created in Phase 3:
+- ✅ axi_monitor.sv - Passive observer and transaction broadcaster
+- ✅ axi_scoreboard.sv - Data verification component
+- ✅ axi_env.sv - Environment to tie agent and scoreboard together
+
+#### Phase 3 Checkpoints Created:
+- ✅ [checkpoint_07.md](../checkpoints/checkpoint_07.md) - Monitors & Analysis Ports
+- ✅ [checkpoint_08.md](../checkpoints/checkpoint_08.md) - Scoreboards
+
+#### Next Steps:
+- [ ] Complete TODOs in `phase3_scoreboards/`
+- [ ] Review checkpoint questions for Phase 3
