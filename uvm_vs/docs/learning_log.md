@@ -230,3 +230,31 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: January 20, 2026
+
+### Session 4: Adding SystemVerilog Foundation (Phase 0)
+
+#### What I Added Today:
+1. **SystemVerilog OOP Concepts:**
+   - Created practice and solution files for classes, inheritance, polymorphism, and virtual functions (`sv_oops.sv`).
+   - Added `00a_sv_oops.md` explaining core concepts with Mermaid diagrams to visualize inheritance.
+
+2. **SystemVerilog Data Structures:**
+   - Added practice files for Queues, Dynamic Arrays, and Associative Arrays (`sv_data_structures.sv`).
+   - Created `00b_sv_data_structures.md` mapping data structure usage to verification contexts.
+
+3. **Copy/Clone Operations:**
+   - Implemented practices for shallow copy vs deep copy (`sv_copy_clone.sv`).
+   - Added `00c_sv_copy_clone.md` visually distinguishing shared memory vs independent object copies using Mermaid.
+
+4. **Assertions & Coverage:**
+   - Authored practice files for Immediate and Concurrent assertions, plus Covergroups and Bins (`sv_assertions.sv`, `sv_coverage.sv`).
+   - Documented SVA temporal logic and functional coverage goals in `00d_sv_assertions_coverage.md`.
+
+5. **Checkpoints:**
+   - Authored Checkpoint 07 (OOP/Data Structures) and Checkpoint 08 (Assertions/Coverage) to reinforce theoretical knowledge before progressing to UVM components.
+
+#### Key Takeaways:
+- SystemVerilog OOP is the bedrock of UVM factory overrides (relies heavily on `virtual` functions and polymorphism).
+- Properly implementing custom `copy` and `clone` functions is crucial to avoid unintended shared state in verification components.
