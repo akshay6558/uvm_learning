@@ -230,3 +230,25 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: February 20, 2026
+
+### Session 4: Adding SystemVerilog Foundations & Advanced UVM Visualization
+
+#### What I Completed:
+- ✅ Created `phase0_sv_foundation` to explicitly cover SV prereqs (OOP, data structures, copy/clone, assertions).
+- ✅ Added foundational concept docs in `docs/concepts/` (00_sv_*.md) with Mermaid visual aids.
+- ✅ Created advanced concept docs for config_db, monitors, and advanced sequencers (m_sequencer vs p_sequencer).
+- ✅ Built out `sv_*.sv` practice files and `_SOLUTIONS.sv` for hands-on learning.
+- ✅ Updated the main README with the new directory tree and current Phase 0 goals.
+
+#### Key Concept Visualizations Included:
+- OOP Hierarchy maps using Mermaid class diagrams.
+- Memory mapping for Associative Arrays.
+- Shallow vs Deep copy object pointing charts.
+- Config_db and Virtual Sequence sequence flow charts.
+
+#### Action Items:
+- [ ] Read through the new phase 0 concepts.
+- [ ] Complete the practice files in `phase0_sv_foundation/`.
+- [ ] Answer the new `checkpoint_00.md`.
