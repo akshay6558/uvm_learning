@@ -230,3 +230,31 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current Date
+
+### Session 4: Starting Phase 3 - Scoreboards and TLM Communication
+
+#### Phase 3 Overview:
+**Goal:** Master monitors, scoreboards, and TLM analysis ports to build a complete verification environment.
+
+**Topics:**
+1. Monitors vs Drivers
+2. `uvm_analysis_port` for broadcasting transactions
+3. Scoreboard architecture and `uvm_analysis_imp`
+4. Handling multiple connections with `uvm_tlm_analysis_fifo`
+5. Data comparison and checking
+
+#### Files Created in Phase 3:
+- `README_PHASE3.md`: Phase objectives and tasks.
+- `axi_monitor.sv` / `axi_monitor_SOLUTIONS.sv`: Monitor implementation.
+- `axi_scoreboard.sv` / `axi_scoreboard_SOLUTIONS.sv`: Scoreboard implementation.
+- `docs/concepts/02_monitors_analysis_ports.md`: Theory on monitors.
+- `docs/concepts/03_scoreboards_tlm.md`: Theory on scoreboards.
+- `docs/checkpoints/checkpoint_07.md` & `_SOLUTIONS.md`: Checkpoint on monitors.
+- `docs/checkpoints/checkpoint_08.md` & `_SOLUTIONS.md`: Checkpoint on scoreboards.
+
+#### Next Steps:
+- [ ] Complete `axi_monitor.sv` TODOs.
+- [ ] Complete `axi_scoreboard.sv` TODOs.
+- [ ] Review checkpoints.
