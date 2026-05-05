@@ -230,3 +230,25 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+---
+
+## Date: Phase 3 Start
+
+### Session 4: Transition to Passive Components
+
+#### Phase 3 Overview:
+**Goal:** Implement passive observation and data checking mechanisms using Monitors and Scoreboards.
+
+**Topics:**
+1. Monitors and their role vs Drivers
+2. TLM Analysis Ports for 1-to-many broadcasting
+3. Scoreboards for data verification
+4. `uvm_analysis_imp_decl` macros for multiple inputs
+5. In-order vs Out-of-order checking
+
+#### Next Steps:
+- [ ] Review Concepts 05 and 06
+- [ ] Implement `axi_monitor.sv`
+- [ ] Implement `axi_scoreboard.sv`
+- [ ] Answer Checkpoints 07 and 08
