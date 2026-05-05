@@ -230,3 +230,36 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current Session
+
+### Session 4: Building the SystemVerilog Foundation (Phase 0)
+
+#### Phase 0 Overview:
+**Goal:** Establish a strong understanding of core SystemVerilog features that are heavily utilized in UVM.
+
+**Topics:**
+1. Object-Oriented Programming (Classes, Inheritance, Polymorphism, Encapsulation)
+2. Data Structures (Dynamic Arrays, Queues, Associative Arrays)
+3. Object Copying (Shallow vs Deep Copy) and Cloning
+4. Assertions (Immediate and Concurrent) and Coverage (Covergroups, Bins, Crosses)
+
+#### Files Created in Phase 0:
+- ✅ `phase0_sv_basics/README_PHASE0.md` - Phase outline and instructions
+- ✅ `docs/concepts/02_sv_oop_basics.md` - OOP explanations with flowcharts
+- ✅ `docs/concepts/03_sv_data_structures.md` - Data structure guides with memory map visuals
+- ✅ `docs/concepts/04_sv_copy_clone.md` - Deep vs shallow copy diagrams
+- ✅ `docs/concepts/05_sv_assertions_coverage.md` - SVA and functional coverage overview
+- ✅ `phase0_sv_basics/sv_oop_practice.sv` - Hands-on coding exercises
+- ✅ `phase0_sv_basics/sv_oop_practice_SOLUTIONS.sv` - Reference solutions
+- ✅ `docs/checkpoints/checkpoint_07.md` - Knowledge check for SV fundamentals
+
+#### Key Takeaways:
+- **Polymorphism:** The `virtual` keyword is essential for dynamic method dispatch, crucial for UVM factories and overrides.
+- **Copying:** Shallow copying only copies handles to nested objects, whereas deep copying duplicates the entire object hierarchy. UVM's `clone()` leverages deep copying.
+- **Data Structures:** Queues (`[$]`) are perfect for modeling FIFOs and keeping track of expected transactions in scoreboards. Associative arrays (`[int]`) are ideal for large, sparse memory models.
+
+#### Action Items:
+- [ ] Complete `sv_oop_practice.sv` exercises
+- [ ] Review solutions and understand any mistakes
+- [ ] Answer questions in `checkpoint_07.md`
