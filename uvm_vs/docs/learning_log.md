@@ -230,3 +230,25 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+---
+
+## Date: Current
+
+### Session 4: Starting Phase 3 - Scoreboards and Predictors
+
+#### Phase 3 Overview:
+**Goal:** Master TLM communication and build a complete Scoreboard architecture.
+
+**Topics:**
+1. Transaction Level Modeling (TLM) Communication
+2. `uvm_analysis_port` and `uvm_analysis_export`
+3. Predictors (Reference Models)
+4. Scoreboard with `uvm_tlm_analysis_fifo`
+
+#### Next Steps:
+- [ ] Complete TODOs in `axi_monitor_tlm.sv`
+- [ ] Complete TODOs in `axi_predictor.sv`
+- [ ] Complete TODOs in `axi_scoreboard.sv`
+- [ ] Answer Checkpoint 7 (TLM)
+- [ ] Answer Checkpoint 8 (Scoreboards)
