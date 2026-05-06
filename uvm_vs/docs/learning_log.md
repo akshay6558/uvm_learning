@@ -230,3 +230,7 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+### Session: Adding SV Foundations and Advanced UVM Components
+- Added phase0_sv_foundation
+- Added phase3_uvm_components
