@@ -62,3 +62,10 @@ Track your progress in `docs/learning_log.md`
 
 - UVM Cookbook: 6_UVM_Cookbook.pdf
 - Mentor: GitHub Copilot (Claude Sonnet 4.5)
+├── phase0_sv_foundation/
+│   ├── sv_oop_basics.sv
+│   ├── sv_data_structures.sv
+│   ├── sv_copy_clone.sv
+│   └── sv_assertions_coverage.sv
+├── phase3_uvm_components/
+│   └── config_db_practice.sv
