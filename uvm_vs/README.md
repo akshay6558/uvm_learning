@@ -14,6 +14,11 @@ This directory contains my UVM learning materials focused on:
 uvm_vs/
 ├── README.md                          # This file
 ├── docs/
+│   ├── concepts/
+│   │   ├── 02_scoreboard_basics.md
+│   ├── checkpoints/
+│   │   ├── checkpoint_07.md
+│   │   ├── checkpoint_07_SOLUTIONS.md
 │   ├── learning_log.md               # Daily progress tracking
 │   ├── concepts/
 │   │   ├── 01_sequence_basics.md
@@ -38,6 +43,10 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_scoreboards/
+│   ├── README_PHASE3.md
+│   ├── axi_scoreboard.sv
+│   └── axi_scoreboard_SOLUTIONS.sv
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
@@ -62,3 +71,10 @@ Track your progress in `docs/learning_log.md`
 
 - UVM Cookbook: 6_UVM_Cookbook.pdf
 - Mentor: GitHub Copilot (Claude Sonnet 4.5)
+
+## 🎯 Next Phase: Phase 3 - Scoreboards
+**Goal:** Build an AXI scoreboard, learn TLM and associative arrays.
+
+**Tasks:**
+- [ ] Complete axi_scoreboard.sv (TODO 1-4)
+- [ ] Answer Checkpoint 07 Questions

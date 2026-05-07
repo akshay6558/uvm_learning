@@ -230,3 +230,28 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+---
+
+## Date: January 19, 2026
+
+### Session 4: Starting Phase 3 - Scoreboards & TLM Communication
+
+#### Phase 3 Overview:
+**Goal:** Learn how to predict, store, and check expected transactions vs actual DUT transactions using UVM TLM constructs.
+
+**Topics:**
+1. Analysis Ports and Exports
+2. UVM TLM Analysis FIFOs
+3. Modeling memory using Associative Arrays
+4. Implementing UVM Scoreboards
+
+#### Files Created in Phase 3:
+- ✅ `02_scoreboard_basics.md` - Concept documentation for Scoreboards and TLM.
+- ✅ `checkpoint_07.md` - Quiz on Analysis Ports, TLM FIFOs, and Associative Arrays.
+- ✅ `axi_scoreboard.sv` - Practice file for implementing an AXI Scoreboard.
+
+#### Next Steps:
+- [ ] Complete TODO 1-4 in `axi_scoreboard.sv`
+- [ ] Read and understand the solutions in `axi_scoreboard_SOLUTIONS.sv`
+- [ ] Answer Checkpoint 07 questions
