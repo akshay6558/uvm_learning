@@ -230,3 +230,26 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+---
+
+## Date: Current Session
+
+### Session 4: Adding SystemVerilog Foundations & UVM Visuals
+
+#### Phase 0 & UVM Concepts Overview:
+**Goal:** Build a robust foundational understanding of SystemVerilog OOP, data structures, copying mechanisms, and assertions before diving deep into UVM architectures.
+
+#### What I Completed Today:
+- ✅ **Phase 0 Created:** Added `phase0_sv_basics` directory with hands-on practice (`// TODO`) and solution files.
+- ✅ **SV OOP & Data Structures:** Created materials covering classes, polymorphism, queues, dynamic/associative arrays.
+- ✅ **Copy vs Clone:** Explored the crucial difference between object handles, shallow copies, and deep copies via custom functions.
+- ✅ **Assertions & Coverage:** Created practical examples for immediate/concurrent assertions and covergroups to measure test effectiveness.
+- ✅ **Presentation Visuals:** Authored `01_sv_uvm_visuals.md` containing Mermaid.js diagrams for arrays, copies, sequence flows, monitor architectures, and virtual sequences.
+- ✅ **UVM Concepts Expanded:** Documented `config_db`, `m_sequencer vs p_sequencer`, and active/passive Agent architectures.
+- ✅ **Checkpoints Built:** Created `checkpoint_00` for SV fundamentals and `checkpoint_07` for UVM architecture verification.
+
+#### Action Items for Next Session:
+- [ ] Complete the `// TODO` exercises in `phase0_sv_basics/` files to solidify SV knowledge.
+- [ ] Answer the new `checkpoint_00` and `checkpoint_07` questions without looking at solutions.
+- [ ] Render `01_sv_uvm_visuals.md` into presentation slides (e.g. using Marp or native Markdown previewer).

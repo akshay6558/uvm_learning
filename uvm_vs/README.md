@@ -62,3 +62,16 @@ Track your progress in `docs/learning_log.md`
 
 - UVM Cookbook: 6_UVM_Cookbook.pdf
 - Mentor: GitHub Copilot (Claude Sonnet 4.5)
+
+## 🎯 Phase 0: SystemVerilog Foundation (Prerequisite)
+
+**Goal:** Master the core SystemVerilog constructs required for UVM.
+
+**Tasks:**
+- [ ] Complete `oop_basics.sv`
+- [ ] Complete `data_structures.sv`
+- [ ] Complete `copy_clone.sv`
+- [ ] Complete `assertions_coverage.sv`
+- [ ] Answer Phase 0 Checkpoint Questions
+
+*(Note: Ensure you have completed Phase 0 before diving into Phase 1.)*
