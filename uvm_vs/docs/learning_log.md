@@ -230,3 +230,21 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: January 20, 2026
+
+### Session 4: Starting Phase 3 - Scoreboards & Analysis
+
+#### Phase 3 Overview:
+**Goal:** Master UVM Analysis Ports, Scoreboards, and Functional Coverage
+
+#### Files Created in Phase 3:
+- axi_monitor.sv - Monitors DUT signals
+- axi_scoreboard.sv - Checks correctness
+- axi_subscriber.sv - Collects functional coverage
+- env_integration.sv - TLM connections
+
+#### Next Steps:
+- [ ] Complete TODOs in Phase 3 files
+- [ ] Connect components in Environment
+- [ ] Answer checkpoints 07 and 08
