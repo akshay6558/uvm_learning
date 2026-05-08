@@ -230,3 +230,23 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current Session
+
+### Session 4: Planning SystemVerilog Foundation and Advanced UVM Topics
+
+#### Expanding the Curriculum:
+**Goal:** Create a complete flow from beginner SystemVerilog to advanced UVM verification.
+
+**What was planned:**
+1. **Phase 0: SystemVerilog Foundation**
+   - Added learning module to establish strong SV fundamentals (OOP, Copy/Clone, Data Structures, Assertions).
+2. **Phase 3: Advanced UVM Components**
+   - Planned roadmap for architecture topics like `config_db`, Monitors, Agents, Driver-Sequencer communication, and `m_sequencer` vs `p_sequencer`.
+3. **Visual Learning Tools**
+   - Added `docs/presentations/` to store slideshows.
+   - Integrating Mermaid.js diagrams to visualize flow charts, memory maps, and transaction flows.
+
+**Next Steps:**
+- Complete Phase 0 SystemVerilog tutorials and checkpoints.
+- Build Phase 3 UVM structural documentation.

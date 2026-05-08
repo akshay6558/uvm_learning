@@ -20,13 +20,15 @@ uvm_vs/
 │   │   ├── 02_sequencer_architecture.md
 │   │   ├── 03_driver_implementation.md
 │   │   └── 04_response_handling.md
-│   └── checkpoints/
-│       ├── checkpoint_01.md          # Phase 1: Sequence Flow
-│       ├── checkpoint_02.md          # Phase 1: Randomization
-│       ├── checkpoint_03.md          # Phase 1: Response Handling
-│       ├── checkpoint_04.md          # Phase 2: Read & Mixed Sequences
-│       ├── checkpoint_05.md          # Phase 2: Slave Components
-│       └── checkpoint_06.md          # Phase 2: Virtual Sequences
+│   ├── checkpoints/
+│   │   ├── checkpoint_01.md          # Phase 1: Sequence Flow
+│   │   ├── checkpoint_02.md          # Phase 1: Randomization
+│   │   ├── checkpoint_03.md          # Phase 1: Response Handling
+│   │   ├── checkpoint_04.md          # Phase 2: Read & Mixed Sequences
+│   │   ├── checkpoint_05.md          # Phase 2: Slave Components
+│   │   └── checkpoint_06.md          # Phase 2: Virtual Sequences
+│   └── presentations/                # Slides and visual aids
+├── phase0_sv_foundation/             # Foundation SystemVerilog concepts
 ├── phase1_foundation/
 │   ├── axi_seq_item.sv               # TODO 1-2
 │   ├── axi_write_seq.sv              # TODO 3-4
@@ -38,13 +40,14 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_uvm_components/            # UVM advanced architecture (planned)
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 0 - SV Foundation & Curriculum Expansion
 
 **Goal:** Generate and send single AXI Write transaction
 
