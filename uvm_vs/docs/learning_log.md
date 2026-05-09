@@ -1,6 +1,18 @@
 # Learning Log
 
 ## Date: January 15, 2026
+## Date: [Current Date]
+
+### Session 0: SystemVerilog Foundations
+
+#### Phase 0 Overview:
+**Goal:** Master SystemVerilog OOP, Data Structures, and Coverage
+
+#### Next Steps:
+- [ ] Complete Phase 0 concepts and checkpoints
+
+---
+
 
 ### Session 1: Understanding Sequence-Sequencer-Driver Flow
 
