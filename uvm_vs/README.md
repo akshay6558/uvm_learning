@@ -20,13 +20,27 @@ uvm_vs/
 │   │   ├── 02_sequencer_architecture.md
 │   │   ├── 03_driver_implementation.md
 │   │   └── 04_response_handling.md
+│   │   ├── 05_sv_oop_basics.md
+│   │   ├── 06_sv_data_structures.md
+│   │   ├── 07_sv_copy_clone.md
+│   │   └── 08_sv_assertions_coverage.md
 │   └── checkpoints/
 │       ├── checkpoint_01.md          # Phase 1: Sequence Flow
 │       ├── checkpoint_02.md          # Phase 1: Randomization
 │       ├── checkpoint_03.md          # Phase 1: Response Handling
 │       ├── checkpoint_04.md          # Phase 2: Read & Mixed Sequences
 │       ├── checkpoint_05.md          # Phase 2: Slave Components
-│       └── checkpoint_06.md          # Phase 2: Virtual Sequences
+│       ├── checkpoint_06.md          # Phase 2: Virtual Sequences
+│       ├── checkpoint_07.md          # Phase 0: SV OOP & Data Structures
+│       ├── checkpoint_08.md          # Phase 0: SV Copy & Clone
+│       └── checkpoint_09.md          # Phase 0: Assertions & Coverage
+├── phase0_systemverilog/
+│   ├── README_PHASE0.md
+│   ├── sv_oop_practice.sv
+│   ├── sv_data_structures.sv
+│   ├── sv_copy_clone.sv
+│   ├── sv_assertions.sv
+│   └── sv_coverage.sv
 ├── phase1_foundation/
 │   ├── axi_seq_item.sv               # TODO 1-2
 │   ├── axi_write_seq.sv              # TODO 3-4
@@ -44,14 +58,16 @@ uvm_vs/
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 0 - SystemVerilog Foundations
 
-**Goal:** Generate and send single AXI Write transaction
+**Goal:** Master SystemVerilog OOP, Data Structures, and Coverage
 
 **Tasks:**
-- [ ] Complete axi_seq_item.sv (TODO 1-2)
-- [ ] Complete axi_write_seq.sv (TODO 3-4)
-- [ ] Complete axi_driver.sv (TODO 5-8)
+- [ ] Complete sv_oop_practice.sv
+- [ ] Complete sv_data_structures.sv
+- [ ] Complete sv_copy_clone.sv
+- [ ] Complete sv_assertions.sv
+- [ ] Complete sv_coverage.sv
 - [ ] Answer Checkpoint Questions
 
 ## 📝 Learning Log
