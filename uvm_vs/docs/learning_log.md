@@ -230,3 +230,28 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+### Session 4: Starting Phase 3 - Monitors and Scoreboards
+
+#### Phase 3 Overview:
+**Goal:** Master passive components and data verification.
+
+**Topics:**
+1. Monitor architecture and passive observation
+2. `uvm_analysis_port` and publish-subscribe model
+3. Scoreboard design and reference models
+4. TLM Analysis FIFOs and data comparison
+
+#### Files Created in Phase 3:
+- ✅ axi_monitor.sv - Passive monitoring of AXI interface
+- ✅ axi_scoreboard.sv - Data verification and comparison
+
+#### Key Concepts to Master:
+- **Monitor:** Samples signals on correct clock edges, converts to transactions, broadcasts via `uvm_analysis_port`.
+- **Scoreboard:** Receives transactions via `uvm_tlm_analysis_fifo`, maintains reference memory, compares actual vs expected data.
+- **Analysis Port:** Non-blocking, broadcast capability (one-to-many).
+
+#### Action Items:
+- [ ] Complete TODOs in axi_monitor.sv
+- [ ] Complete TODOs in axi_scoreboard.sv
+- [ ] Answer Checkpoints 07 and 08
