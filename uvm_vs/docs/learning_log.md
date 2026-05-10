@@ -230,3 +230,12 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+### Session 3: Scoreboards and TLM
+#### What I Learned Today:
+1. **TLM Ports:**
+   - Analysis ports broadcast transactions to zero or more subscribers.
+   - Analysis exports receive transactions.
+2. **Scoreboard Implementation:**
+   - Uses uvm_scoreboard base class.
+   - Compares expected vs actual transactions using write() methods.
