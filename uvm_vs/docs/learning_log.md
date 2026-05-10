@@ -230,3 +230,35 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+---
+
+## Date: [Current Date]
+
+### Session 4: Transition to Phase 3 - SystemVerilog Fundamentals
+
+#### Phase 3 Overview:
+**Goal:** Solidify core SystemVerilog knowledge required for advanced UVM topics.
+
+**Topics:**
+1. Object-Oriented Programming (Classes, Inheritance, Polymorphism)
+2. Data Structures (Dynamic Arrays, Queues, Associative Arrays)
+3. Object Copying (Shallow vs. Deep vs. Clone)
+4. SystemVerilog Assertions (SVA)
+5. Functional Coverage (Covergroups, Coverpoints)
+
+#### Files Created:
+- ✅ `phase3_sv_fundamentals/README_PHASE3.md`
+- ✅ `docs/presentations/01_sv_fundamentals_presentation.md`
+- ✅ `docs/concepts/05_sv_oops_data_structures.md`
+- ✅ `docs/concepts/06_copy_clone_deep_shallow.md`
+- ✅ `docs/concepts/07_assertions_coverage.md`
+- ✅ `phase3_sv_fundamentals/sv_oops_practice.sv`
+- ✅ `phase3_sv_fundamentals/sv_assertions_coverage.sv`
+- ✅ `docs/checkpoints/checkpoint_07.md`
+
+#### Action Items:
+- [ ] Review presentation slides (Marp/Mermaid flowcharts)
+- [ ] Read through concepts 05, 06, and 07
+- [ ] Complete practice exercises (TODOs) in the phase 3 directory
+- [ ] Test knowledge against Checkpoint 07
