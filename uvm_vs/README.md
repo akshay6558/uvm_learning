@@ -38,13 +38,28 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_scoreboards/
+│   ├── axi_monitor.sv
+│   ├── axi_scoreboard.sv
+│   └── README_PHASE3.md
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
     └── top.sv
 ```
 
-## 🎯 Current Phase: Phase 1 - Foundation
+## 🎯 Current Phase: Phase 3 - Scoreboards
+
+**Goal:** Implement TLM communication and verify transactions using a scoreboard
+
+**Tasks:**
+- [ ] Complete axi_monitor.sv
+- [ ] Complete axi_scoreboard.sv
+- [ ] Answer Checkpoint Questions
+
+## 🎯 Previous Phase: Phase 2 - Advanced
+
+## 🎯 Previous Phase: Phase 1 - Foundation
 
 **Goal:** Generate and send single AXI Write transaction
 
