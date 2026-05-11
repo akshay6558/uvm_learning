@@ -14,6 +14,8 @@ This directory contains my UVM learning materials focused on:
 uvm_vs/
 ├── README.md                          # This file
 ├── docs/
+│   ├── presentations/
+│   │   └── 00_sv_basics.md
 │   ├── learning_log.md               # Daily progress tracking
 │   ├── concepts/
 │   │   ├── 01_sequence_basics.md
@@ -27,6 +29,11 @@ uvm_vs/
 │       ├── checkpoint_04.md          # Phase 2: Read & Mixed Sequences
 │       ├── checkpoint_05.md          # Phase 2: Slave Components
 │       └── checkpoint_06.md          # Phase 2: Virtual Sequences
+├── phase0_systemverilog/
+│   ├── sv_oops.sv
+│   ├── sv_data_structures.sv
+│   ├── sv_copy_clone.sv
+│   └── sv_assertions_coverage.sv
 ├── phase1_foundation/
 │   ├── axi_seq_item.sv               # TODO 1-2
 │   ├── axi_write_seq.sv              # TODO 3-4
@@ -43,6 +50,17 @@ uvm_vs/
     ├── axi_test.sv
     └── top.sv
 ```
+
+## 🎯 Previous Phase: Phase 0 - SystemVerilog Foundation
+
+**Goal:** Master basic SystemVerilog constructs required for UVM.
+
+**Tasks:**
+- [x] Complete sv_oops.sv
+- [x] Complete sv_data_structures.sv
+- [x] Complete sv_copy_clone.sv
+- [x] Complete sv_assertions_coverage.sv
+- [x] Answer Checkpoint 0 Questions
 
 ## 🎯 Current Phase: Phase 1 - Foundation
 
