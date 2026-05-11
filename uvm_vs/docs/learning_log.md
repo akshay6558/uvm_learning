@@ -230,3 +230,28 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+---
+
+## Date: January 20, 2026
+
+### Session 4: Starting Phase 3 - Scoreboards and Predictors
+
+#### Phase 3 Overview:
+**Goal:** Implement Reference Models and Scoreboards using TLM Analysis Ports
+
+**Topics:**
+1. TLM Analysis Ports and Exports
+2. Building Predictors (Reference Models)
+3. Implementing Scoreboards
+4. Connecting components in the Environment
+
+#### Files to Implement in Phase 3:
+- [ ] axi_predictor.sv
+- [ ] axi_scoreboard.sv
+- [ ] axi_env.sv
+
+#### Next Steps:
+- Review analysis ports concepts
+- Complete TODOs in the Phase 3 files
+- Answer Checkpoint 7 and 8 questions

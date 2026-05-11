@@ -38,6 +38,10 @@ uvm_vs/
 │   ├── axi_read_seq.sv
 │   ├── axi_mixed_seq.sv
 │   └── axi_virtual_seq.sv
+├── phase3_scoreboards/
+│   ├── axi_predictor.sv
+│   ├── axi_scoreboard.sv
+│   └── axi_env.sv
 └── testbench/
     ├── axi_if.sv
     ├── axi_test.sv
