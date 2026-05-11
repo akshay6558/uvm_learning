@@ -230,3 +230,37 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Current
+
+### Session 4: Pre-UVM SystemVerilog Foundation (Phase 0)
+
+#### Phase 0 Overview:
+**Goal:** Build a solid foundation in SystemVerilog before diving into UVM concepts.
+
+**Topics:**
+1. Object-Oriented Programming (Classes, Polymorphism)
+2. Advanced Data Structures (Queues, Dynamic/Associative Arrays)
+3. Copy vs. Clone Methods (Crucial for transaction duplication)
+4. Assertions and Functional Coverage
+
+#### Files Created in Phase 0:
+- ✅ sv_oops.sv - OOP basics, inheritance, polymorphism
+- ✅ sv_data_structures.sv - Usage of arrays and queues
+- ✅ sv_copy_clone.sv - Implementing custom deep copy and clone
+- ✅ sv_assertions_coverage.sv - Immediate/concurrent assertions and covergroups
+- ✅ docs/concepts/00_sv_oops_data_structures.md - OOP & Data Structures Theory
+- ✅ docs/concepts/00_sv_copy_clone_assertions.md - Copy/Clone & Assertions Theory
+- ✅ docs/presentations/00_sv_basics.md - Marp slides with Mermaid diagrams
+- ✅ docs/checkpoints/checkpoint_00.md - Phase 0 assessment quiz
+
+#### Key Concepts Mastered:
+1. **Handle vs Object:** A handle is just a pointer. `new()` is required to allocate memory for the object.
+2. **Associative Arrays:** Best choice for sparse memory modeling (e.g. 4GB address space where only a few addresses are used).
+3. **Deep vs Shallow Copy:** Shallow copy shares internal objects; deep clone creates completely new distinct instances, which is required for UVM.
+4. **Coverage:** Covergroups define the model, coverpoints select the variable, and bins categorize the values.
+
+#### Next Steps:
+- Review the provided presentation slides
+- Complete all `// TODO` exercises in Phase 0 source files
+- Test knowledge with Checkpoint 0
