@@ -230,3 +230,16 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: Phase 3 Start
+
+### Session 4: Monitors and Scoreboards
+
+#### Phase 3 Overview:
+**Goal:** Master passive monitoring and data checking.
+
+**Topics:**
+1. UVM Monitors
+2. Analysis Ports and TLM basics
+3. UVM Scoreboards
+4. Predictors and checking logic
