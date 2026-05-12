@@ -230,3 +230,38 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+---
+
+## Date: [Current Date]
+
+### Session 4: Establishing Phase 0 - SystemVerilog Foundations
+
+#### Phase 0 Overview:
+**Goal:** Build strong SystemVerilog fundamentals to prepare for UVM.
+Recognized that UVM is built entirely on SV classes and advanced data structures.
+
+**Topics Added:**
+1. OOP: Virtual methods, polymorphism, inheritance
+2. Data Structures: Queues and Associative Arrays (for memory modeling)
+3. Object Management: Shallow copy vs Deep copy, and implementing `clone()`
+4. Verification: SystemVerilog Assertions (SVA) and Functional Coverage
+
+#### Files Created:
+- ✅ sv_oop.sv & sv_oop_SOLUTIONS.sv
+- ✅ sv_data_structures.sv & sv_data_structures_SOLUTIONS.sv
+- ✅ sv_copy_clone.sv & sv_copy_clone_SOLUTIONS.sv
+- ✅ sv_assertions_coverage.sv & sv_assertions_coverage_SOLUTIONS.sv
+- ✅ Concept Docs (00_sv_*.md)
+- ✅ Visual Presentations (00_sv_basics_presentation.md, 01_uvm_architecture_presentation.md)
+- ✅ Checkpoint 00 (checkpoint_00_sv_basics.md)
+
+#### Key Insights:
+- **Polymorphism** is the reason everything in UVM uses `virtual` methods. It allows generic UVM code to call our custom overridden methods.
+- **Copy vs Clone**: A shallow copy of a transaction only copies handles for nested objects (like headers). This causes pointer aliasing. UVM relies on deep copying (cloning) to pass transactions safely between monitors and scoreboards.
+- **Associative Arrays** are required for modeling large memories (like a 4GB AXI address space) without crashing the simulator with out-of-memory errors.
+
+#### Next Steps:
+- Complete the Phase 0 practice files.
+- Complete Checkpoint 00.
+- Transition back to Phase 1 with a stronger understanding of SV classes.
