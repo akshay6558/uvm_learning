@@ -230,3 +230,22 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: January 20, 2026
+
+### Session 4: Starting Phase 3 - Monitors and Scoreboards
+
+#### Phase 3 Overview:
+**Goal:** Master passive components in UVM.
+
+**Topics:**
+1. Monitors: Passive observation of interfaces.
+2. Scoreboards: Verification of transactions.
+3. TLM Analysis Ports and Exports.
+
+#### Files Created in Phase 3:
+- ✅ axi_monitor.sv
+- ✅ axi_scoreboard.sv
+- ✅ Concept 02: Monitors
+- ✅ Concept 03: Scoreboards
+- ✅ Checkpoints 07 & 08
