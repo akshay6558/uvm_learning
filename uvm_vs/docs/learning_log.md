@@ -230,3 +230,16 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: January 20, 2026
+
+### Session 4: SystemVerilog Fundamentals & UVM Visualization
+
+#### What I Learned Today:
+1. **SystemVerilog Basics:** OOP concepts, classes, data structures, copy/clone.
+2. **Assertions & Coverage:** SVA basics and functional coverage.
+3. **UVM Architecture Visualized:** config_db, agents, drivers, sequencers, virtual sequences, m_sequencer vs p_sequencer.
+
+#### Action Items:
+- [ ] Complete TODOs in sv_oop_practice.sv
+- [ ] Answer Checkpoint 00
