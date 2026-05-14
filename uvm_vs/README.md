@@ -15,18 +15,29 @@ uvm_vs/
 ├── README.md                          # This file
 ├── docs/
 │   ├── learning_log.md               # Daily progress tracking
+│   ├── presentations/
+│   │   └── sv_basics_presentation.md
 │   ├── concepts/
+│   │   ├── 00_sv_oop_basics.md
+│   │   ├── 00_sv_assertions_coverage.md
 │   │   ├── 01_sequence_basics.md
 │   │   ├── 02_sequencer_architecture.md
 │   │   ├── 03_driver_implementation.md
 │   │   └── 04_response_handling.md
 │   └── checkpoints/
+│       ├── checkpoint_00.md          # Phase 0: SV Basics
 │       ├── checkpoint_01.md          # Phase 1: Sequence Flow
 │       ├── checkpoint_02.md          # Phase 1: Randomization
 │       ├── checkpoint_03.md          # Phase 1: Response Handling
 │       ├── checkpoint_04.md          # Phase 2: Read & Mixed Sequences
 │       ├── checkpoint_05.md          # Phase 2: Slave Components
 │       └── checkpoint_06.md          # Phase 2: Virtual Sequences
+├── phase0_sv_basics/
+│   ├── README_PHASE0.md
+│   ├── practice_oop.sv
+│   ├── practice_oop_SOLUTIONS.sv
+│   ├── practice_assertions.sv
+│   └── practice_assertions_SOLUTIONS.sv
 ├── phase1_foundation/
 │   ├── axi_seq_item.sv               # TODO 1-2
 │   ├── axi_write_seq.sv              # TODO 3-4
