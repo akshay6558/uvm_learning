@@ -230,3 +230,27 @@ vseq.start(null);  // Virtual seq doesn't run ON a sequencer
 - Build complexity incrementally
 
 ---
+
+## Date: January 19, 2026
+
+### Session 4: Starting Phase 0 - SystemVerilog Basics
+
+#### Phase 0 Overview:
+**Goal:** Master the fundamentals of SystemVerilog required for UVM.
+
+**Topics:**
+1. Object-Oriented Programming (OOP) in SV (Classes, Inheritance, Polymorphism).
+2. Copy vs Clone, Deep vs Shallow Copy.
+3. Assertions (SVA) for protocol checking.
+4. Functional Coverage.
+
+#### Files Created in Phase 0:
+- ✅ `practice_oop.sv` - Hands-on OOP exercises.
+- ✅ `practice_assertions.sv` - Hands-on Assertion and Coverage exercises.
+- ✅ Concept docs: `00_sv_oop_basics.md`, `00_sv_assertions_coverage.md`.
+- ✅ Checkpoint: `checkpoint_00.md`.
+- ✅ Presentation: `sv_basics_presentation.md`.
+
+#### Next Steps:
+- [ ] Complete practice exercises.
+- [ ] Review slides.
